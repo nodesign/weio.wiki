@@ -20,7 +20,7 @@ def blinky() :
 ```
 ***
 ## digitalRead(pin)
-Reads actual voltage on corresponding pin. There are two possible answers : 0 if pin is connected to the Ground or 1 if positive voltage is detected. If only digitalRead function is provided, pin will be in HIGH Z state. See [inputMode(pin,mode)](https://github.com/nodesign/weio/wiki/Weio-GPIO-API-using-UPER-board#inputmodepin-mode) function for more options. 
+Reads actual voltage on corresponding pin. There are two possible answers : 0 if pin is connected to the Ground or 1 if positive voltage is detected. If only digitalRead function is provided, pin will be in HIGH Z state. See [inputMode(pin,mode)](http://github.com/nodesign/weio/wiki/Weio-GPIO-API-using-UPER-board#inputmodepin-mode) function for more options. 
 ```python
 from weioLib.weioGpio import WeioGpio
 from weioLib.weioUserApi import attach
@@ -104,5 +104,110 @@ def loop() :
             weio.pwmWrite(21,255-i)
             time.sleep(0.03)
 ```
+***
+## setPwmPeriod(period)
+Overrides default value of 20000ms to set new period value for whole 6 PWM pins. Period value must be superior than 0 and inferior than 65535.
+```python
+from weioLib.weioGpio import WeioGpio
+from weioLib.weioUserApi import attach
+import time
 
-   
+def setup() :
+    attach.process(loop)
+    
+def loop() :
+    weio = WeioGpio()
+    weio.setPwmPeriod(10000)
+    while True:
+        print "fade in"
+        # count from 0 to 255 by 5
+        for i in xrange(0,256,5):
+            weio.pwmWrite(19,i)
+            weio.pwmWrite(20,i)
+            weio.pwmWrite(21,i)
+            time.sleep(0.03)
+        print "fade out"    
+        for i in xrange(0,256,5):
+            weio.pwmWrite(19,255-i)
+            weio.pwmWrite(20,255-i)
+            weio.pwmWrite(21,255-i)
+            time.sleep(0.03)
+```
+***
+## setPwmLimit(limit)
+Overrides default limit of 8bits for PWM precision. This value sets PWM counting upper limit and it's expressed as decimal value. This limit will be applied to all 6 PWM pins.
+```python
+from weioLib.weioGpio import WeioGpio
+from weioLib.weioUserApi import attach
+import time
+
+def setup() :
+    attach.process(loop)
+    
+def loop() :
+    weio = WeioGpio()
+    weio.setPwmLimit(512)
+    while True:
+        print "fade in"
+        # count from 0 to 512 by 5
+        for i in xrange(0,512,5):
+            weio.pwmWrite(19,i)
+            weio.pwmWrite(20,i)
+            weio.pwmWrite(21,i)
+            time.sleep(0.03)
+        print "fade out"    
+        for i in xrange(0,512,5):
+            weio.pwmWrite(19,255-i)
+            weio.pwmWrite(20,255-i)
+            weio.pwmWrite(21,255-i)
+            time.sleep(0.03)
+```
+***
+## setPwmPeriod0(period) and setPwmPeriod1(period)
+Sets specific period frequencies on two different PWM banks. PWM0 bank refers to pins : 19,20,21 and PWM1 bank refers to pins : 22,23,24. See setPwmPeriod(period) function for more details.
+***
+## setPwmLimit0(limit) and setPwmLimit1(limit)
+Sets specific PWM limit precision on two different PWM banks. PWM0 bank refers to pins : 19,20,21 and PWM1 bank refers to pins : 22,23,24. See setPwmLimit(limit) function for more details.
+***
+## attachInterrupt(pin, mode, callback) and detachInterrupt(pin)
+Attaches signal interrupt on pin and calls given function each time when signal condition is fulfilled. Signal can fire interrupt on these conditions : signal is HIGH, signal is LOW, signal CHANGE, signal RISING and signal FALLING. There can be 8 interruptions declared. If you want to stop interruption on pin call detachInterruption(pin) function.
+Callback function that is provided will be filled in option by integer type of signal change that occurred. Use interruptType[iType] to decode integer in human readable format : RISING, FALLING,...
+
+```python
+from weioLib.weioGpio import WeioGpio
+from weioLib.weioUserApi import attach, FALLING, RISING, interruptType
+
+import time
+
+def setup() :
+    attach.process(testInterruptions)
+    
+def testInterruptions():
+    weio = WeioGpio()
+    
+    # attach interruption on pin 15, activate on Falling edge
+    # attach interruption on pin 30, activate on Rising edge
+    weio.attachInterrupt(15, FALLING, button0)
+    weio.attachInterrupt(30, RISING, button1)
+    
+    # sleep 10 seconds and test during this time
+    time.sleep(10)
+    
+    # detach interrupts
+    weio.detachInterrupt(15)
+    print ("interrupt on pin 15 detached")
+    weio.detachInterrupt(30)
+    print ("interrupt on pin 30 detached")
+    
+# This is attached callback to interrupt
+def button0(iType):
+    # callback receives "key", integer that can be decoded using
+    # inetrruptKey(key) to know if signal was Rising, Falling, etc...
+    print "Interruption    0 : " + interruptType[iType]
+    
+    
+def button1(iType):
+    # callback receives "key", integer that can be decoded using
+    # inetrruptKey(key) to know if signal was Rising, Falling, etc...
+    print "Interruption    1 : " + interruptType[iType]
+```
