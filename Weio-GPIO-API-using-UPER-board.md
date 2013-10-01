@@ -20,7 +20,7 @@ def blinky() :
 ```
 ***
 ## digitalRead(pin)
-Reads actual voltage on corresponding pin. There are two possible answers : 0 if pin is connected to the Ground or 1 if positive voltage is detected. If only digitalRead function is provided, pin will be in HIGH Z state. See  function for more options. 
+Reads actual voltage on corresponding pin. There are two possible answers : 0 if pin is connected to the Ground or 1 if positive voltage is detected. If only digitalRead function is provided, pin will be in HIGH Z state. See [inputMode(pin,mode)](https://github.com/nodesign/weio/wiki/Weio-GPIO-API-using-UPER-board#inputmodepin-mode) function for more options. 
 ```python
 from weioLib.weioGpio import WeioGpio
 from weioLib.weioUserApi import attach
