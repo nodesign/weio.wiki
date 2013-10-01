@@ -58,3 +58,51 @@ def loop() :
         print (val)
         time.sleep(cadence)
 ```
+## analogRead(pin)
+Reads input on specified Analog to Digital Convertor. ADC is available on pins from 25 to 32 Output is 10bits resolution or from 0-1023
+```python
+from weioLib.weioGpio import WeioGpio
+from weioLib.weioUserApi import attach
+import time
+
+def setup() :
+    attach.process(loop)
+    
+def loop() :
+    weio = WeioGpio()
+    cadence = 0.1
+    while True:
+        val = weio.analogRead(30)
+        print val
+        time.sleep(cadence)
+```
+***
+## pwmWrite(pin)
+Pulse with modulation is available at 6 pins from 19-24 and has 16bits of precision. By default WeIO sets PWM frequency at 20000ms and 8bit precision or from 0-255. This setup is well situated for driving LED lighting. Precision and frequency can be changed separately by calling additional functions for other uses : setPwmPeriod and setPwmLimit. PWM can also drive two different frequencies on two separate banks of 3 pins. For this feature look functions : setPwmPeriod0, setPwmPeriod1, setPwmLimit0 and setPwmLimit1.
+```python
+from weioLib.weioGpio import WeioGpio
+from weioLib.weioUserApi import attach
+import time
+
+def setup() :
+    attach.process(loop)
+    
+def loop() :
+    weio = WeioGpio()
+    while True:
+        print "fade in"
+        # count from 0 to 255 by 5
+        for i in xrange(0,256,5):
+            weio.pwmWrite(19,i)
+            weio.pwmWrite(20,i)
+            weio.pwmWrite(21,i)
+            time.sleep(0.03)
+        print "fade out"    
+        for i in xrange(0,256,5):
+            weio.pwmWrite(19,255-i)
+            weio.pwmWrite(20,255-i)
+            weio.pwmWrite(21,255-i)
+            time.sleep(0.03)
+```
+
+   
