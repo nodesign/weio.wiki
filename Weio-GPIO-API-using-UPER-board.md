@@ -176,7 +176,6 @@ Callback function that is provided will be filled in option by integer type of s
 ```python
 from weioLib.weioGpio import WeioGpio
 from weioLib.weioUserApi import attach, FALLING, RISING, interruptType
-
 import time
 
 def setup() :
