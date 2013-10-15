@@ -69,6 +69,17 @@ function printUsers(data) {
     } 
 }
 ```
+## getMyUuid() 
+Gets unique uuid number generated for this connection. This number is used by server to identify each client and can be used to address other clients that are connected. See getConnectedUsers for example.
+
+GetMyUuid can be called once WeIO is ready for communication. 
+```javascript
+function onWeioReady() {
+  console.log(getMyUuid());
+}
+```
+
+ 
 ## digitalWrite(pin, value)
 Sets voltage to +3.3V or Ground on corresponding pin. This function takes two parameters : pin number and it's state that can be HIGH = +3.3V or LOW = Ground.
 
