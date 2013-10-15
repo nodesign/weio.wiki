@@ -46,6 +46,7 @@ function onWeioReady() {
 
 ## digitalWrite(pin, value)
 Sets voltage to +3.3V or Ground on corresponding pin. This function takes two parameters : pin number and it's state that can be HIGH = +3.3V or LOW = Ground.
+
 In index.html add one button in the body section
 ```html
 <button type="button" id="myButton">ON</button>
@@ -113,40 +114,45 @@ function pinCallback(pinInput) {
 ## inputMode(pin, mode)
 Sets input mode for digitalRead purpose. Available modes are : INPUT_HIGHZ, INPUT_PULLDOWN, INPUT_PULLUP
 This function activates pullups, pulldowns or high Z state on declared pins. If inputMode function is not called and digitalRead is performed pin state will be in high Z by default
-```python
-from weioLib.weioGpio import WeioGpio
-from weioLib.weioUserApi import attach, INPUT_PULLDOWN
-import time
+```javascript
+function onWeioReady() {
+  // sets pulldown resistor on pin 13
+  inputMode(13,INPUT_PULLDOWN);
+  
+  setInterval(function() {
+    // Do something every 100ms
+        //pinCallback will be called when data arrives from server
+        digitalRead(13, pinCallback);
+    }, 100);
+}
 
-def setup() :
-    attach.process(loop)
-    
-def loop() :
-    weio = WeioGpio()
-    cadence = 0.1
-    weio.inputMode(13,INPUT_PULLDOWN)
-    while True:
-        val =  weio.digitalRead(13)
-        print (val)
-        time.sleep(cadence)
+function pinCallback(pinInput) {
+    console.log("Pin number " + String(pinInput.pin) + " is in state " +  String(pinInput.data));
+    if (pinInput.data===0) {
+        $('body').css('background', 'black');
+    } else {
+        $('body').css('background', 'white');
+    }
+}
 ```
-## analogRead(pin)
-Reads input on specified Analog to Digital Convertor. ADC is available on pins from 25 to 32 Output is 10bits resolution or from 0-1023
-```python
-from weioLib.weioGpio import WeioGpio
-from weioLib.weioUserApi import attach
-import time
+***
+## analogRead(pin, callback)
+Reads input on specified Analog to Digital Convertor. ADC is available on pins from 25 to 32 Output is 10bits resolution or from 0-1023.
 
-def setup() :
-    attach.process(loop)
-    
-def loop() :
-    weio = WeioGpio()
-    cadence = 0.1
-    while True:
-        val = weio.analogRead(30)
-        print val
-        time.sleep(cadence)
+AnalogRead asks to provide callback function that will be called when WeIO board finish reading state on the pin. Callback function arguments will be populated with dictionary that provides pin number and ADC value as information. 
+```javascript
+function onWeioReady() {
+  analogRead(30, analogCallback);  
+}
+
+function analogCallback(pinInput) {
+    console.log("Pin number " + String(pinInput.pin) + " ADC value " +  String(pinInput.data));
+    if (pinInput.data > 512) {
+        $('body').css('background', 'black');
+    } else {
+        $('body').css('background', 'white');
+    }
+}
 ```
 ***
 ## pwmWrite(pin)
