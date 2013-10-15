@@ -118,12 +118,7 @@ This function activates pullups, pulldowns or high Z state on declared pins. If 
 function onWeioReady() {
   // sets pulldown resistor on pin 13
   inputMode(13,INPUT_PULLDOWN);
-  
-  setInterval(function() {
-    // Do something every 100ms
-        //pinCallback will be called when data arrives from server
-        digitalRead(13, pinCallback);
-    }, 100);
+  digitalRead(13, pinCallback);
 }
 
 function pinCallback(pinInput) {
@@ -142,7 +137,12 @@ Reads input on specified Analog to Digital Convertor. ADC is available on pins f
 AnalogRead asks to provide callback function that will be called when WeIO board finish reading state on the pin. Callback function arguments will be populated with dictionary that provides pin number and ADC value as information. 
 ```javascript
 function onWeioReady() {
-  analogRead(30, analogCallback);  
+ setInterval(function() {
+    // Do something every 100ms
+        //analogCallback will be called when data arrives from server
+        analogRead(30, analogCallback);
+    }, 100);
+    
 }
 
 function analogCallback(pinInput) {
@@ -155,32 +155,34 @@ function analogCallback(pinInput) {
 }
 ```
 ***
-## pwmWrite(pin)
-Pulse with modulation is available at 6 pins from 19-24 and has 16bits of precision. By default WeIO sets PWM frequency at 20000ms and 8bit precision or from 0-255. This setup is well situated for driving LED lighting. Precision and frequency can be changed separately by calling additional functions for other uses : setPwmPeriod and setPwmLimit. PWM can also drive two different frequencies on two separate banks of 3 pins. For this feature look functions : setPwmPeriod0, setPwmPeriod1, setPwmLimit0 and setPwmLimit1.
-```python
-from weioLib.weioGpio import WeioGpio
-from weioLib.weioUserApi import attach
-import time
+## pwmWrite(pin, value)
+Pulse with modulation is available at 6 pins from 19-24 and has 16bits of precision. By default WeIO sets PWM frequency at 1000us and 8bit precision or from 0-255. This setup is well situated for driving LED lighting. Precision and frequency can be changed separately by calling additional functions for other uses : setPwmPeriod and setPwmLimit. PWM can also drive two different frequencies on two separate banks of 3 pins. For this feature look functions : setPwmPeriod0, setPwmPeriod1, setPwmLimit0 and setPwmLimit1.
+```javascript
+var count = 0;
+var mode = true; // fade in - true, fade out - false
+function onWeioReady() {
+  setInterval(function() {
+    // Do something every 20ms
+    fader();
+    }, 20);
+}
 
-def setup() :
-    attach.process(loop)
-    
-def loop() :
-    weio = WeioGpio()
-    while True:
-        print "fade in"
-        # count from 0 to 255 by 5
-        for i in xrange(0,256,5):
-            weio.pwmWrite(19,i)
-            weio.pwmWrite(20,i)
-            weio.pwmWrite(21,i)
-            time.sleep(0.03)
-        print "fade out"    
-        for i in xrange(0,256,5):
-            weio.pwmWrite(19,255-i)
-            weio.pwmWrite(20,255-i)
-            weio.pwmWrite(21,255-i)
-            time.sleep(0.03)
+function fader() {
+    if (mode) {
+        if (count < 256) {
+            count++;
+        } else {
+            mode = !mode;
+        }
+    } else {
+        if (count > 0) {
+            count--;
+        } else {
+            mode = !mode;
+        }
+    }
+    pwmWrite(20,count);
+}
 ```
 ***
 ## setPwmPeriod(period)
