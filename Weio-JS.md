@@ -30,34 +30,43 @@ To test easily these examples create a new JS file (awesomeProject.js) and add l
 ```
 All examples below are written in awesomeProject.js file. For example this is "Hello world" in JS
 ```javascript
-$( document ).ready(function() {
-  console.log("Hello world");
-});
+function onWeioReady() {
+ console.log("Hello world");
+}
 ```
 ***
+## onWeioReady()
+This function is called when the DOM is fully loaded and websocket to WeIO is fully opened. Main difference between .ready() function from jQuery is that jQuery don't open websockets as they are not part of it's architecture. When using onWeioReady function, websocket communication with WeIO board is guaranteed, otherwise is possible to send messages to server before it fully opens it's websockets. It's recommended to use onWeioReady() instead .ready() from jQuery 
+```javascript
+function onWeioReady() {
+ console.log("DOM is loaded, websocket is opened");
+}
+```
+
 
 ## digitalWrite(pin, value)
 Sets voltage to +3.3V or Ground on corresponding pin. This function takes two parameters : pin number and it's state that can be HIGH = +3.3V or LOW = Ground.
 In index.html add one button in the body section
 ```html
-<button type="button" id="myButton"></button>
+<button type="button" id="myButton">ON</button>
 ```
 In Javascript we can bind one event to this button and then turn one pin HIGH or LOW. Pin 20 is connected to green LED on WeIO board. You will see green LED turning ON and OFF by clicking to button in your interface.
 ```javascript
 // actual state of html button, true - ON, false - OFF
 var buttonState = false;
+function onWeioReady() {
 
-$( document ).ready(function() {
   $( "#myButton" ).click(function() {
      if (buttonState) {
-         digitalWrite(0,HIGH);
+         digitalWrite(20,HIGH);
          $( "#myButton" ).html("ON");
      } else {
-         digitalWrite(0,LOW);
+         digitalWrite(20,LOW);
          $( "#myButton" ).html("OFF");
      }
+     buttonState = !buttonState;
     });
-});
+}
 ```
 
 However you can make automatic blinking LED with calling setInterval JS function like this
