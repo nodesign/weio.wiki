@@ -235,7 +235,7 @@ function onWeioReady() {
 
 function fader() {
     if (mode) {
-        if (count < 256) {
+        if (count < 255) {
             count++;
         } else {
             mode = !mode;
@@ -267,7 +267,7 @@ function onWeioReady() {
 
 function fader() {
     if (mode) {
-        if (count < 256) {
+        if (count < 255) {
             count++;
         } else {
             mode = !mode;
@@ -299,7 +299,7 @@ function onWeioReady() {
 
 function fader() {
     if (mode) {
-        if (count < 513) {
+        if (count < 512) {
             count++;
         } else {
             mode = !mode;
