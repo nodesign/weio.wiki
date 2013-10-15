@@ -88,14 +88,14 @@ function onWeioReady() {
     talkTo(myName, data);
 }
 
-function onMyInbox(data) {
+function onReceiveMessage(data) {
     console.log("Received from ", data.from);
     console.log("Contents ", data.data);
 }
 ```
 ***
-## onMyInbox(data)
-OnMyInbox is callback function that will be called when some client sends message to actual uuid. This function works in pair with talkTo. OnMyInbox is receiving callback and talkTo sender function. In this example message is sent to itself.
+## onReceiveMessage(data)
+onReceiveMessage is callback function that will be called when some client sends message to actual uuid. This function works in pair with talkTo. onReceiveMessage is receiving callback and talkTo sender function. In this example message is sent to itself.
 ```javascript
 function onWeioReady() {
     var myName = getMyUuid();
@@ -104,7 +104,7 @@ function onWeioReady() {
     talkTo(myName, data);
 }
 
-function onMyInbox(data) {
+function onReceiveMessage(data) {
     console.log("Received from ", data.from);
     console.log("Contents ", data.data);
 }
