@@ -42,8 +42,33 @@ function onWeioReady() {
  console.log("DOM is loaded, websocket is opened");
 }
 ```
+## getConnectedUsers(callback)
+This function returns array of all connected users to the server. It's specially useful for communicate between users using WeIO as bridge. However as this function discovers some of client information user can ban it from python code or overload to specify output information. If function is banned then only empty string is returned. 
 
+GetConnectedUsers asks to provide callback function that will be called once WeIO board sent client information. Callback function arguments will be populated with dictionary that provides client information. See example below for all possible keys. These information are get from JS navigator object from each client, keys uuid and ip are defined by server and added to the dictionary.
+```javascript
+function onWeioReady() {
+  $( "#myButton" ).click(function() {
+     getConnectedUsers(printUsers);
+    });
+}
 
+function printUsers(data) {
+    var connections = data.data;
+    for (var i in connections) {
+        console.log("******************************************************");
+        console.log("Client appCodeName ",  connections[i].appCodeName);
+        console.log("Client appName ",      connections[i].appName);
+        console.log("Client appVersion ",   connections[i].appVersion);
+        console.log("Client cookieEnabled ",connections[i].cookieEnabled);
+        console.log("Client ip ",           connections[i].ip);
+        console.log("Client onLine ",       connections[i].onLine);
+        console.log("Client platform ",     connections[i].platform);
+        console.log("Client userAgent ",    connections[i].userAgent);
+        console.log("Client uuid ",         connections[i].uuid);
+    } 
+}
+``
 ## digitalWrite(pin, value)
 Sets voltage to +3.3V or Ground on corresponding pin. This function takes two parameters : pin number and it's state that can be HIGH = +3.3V or LOW = Ground.
 
@@ -156,7 +181,7 @@ function analogCallback(pinInput) {
 ```
 ***
 ## pwmWrite(pin, value)
-Pulse with modulation is available at 6 pins from 19-24 and has 16bits of precision. By default WeIO sets PWM frequency at 1000us and 8bit precision or from 0-255. This setup is well situated for driving LED lighting. Precision and frequency can be changed separately by calling additional functions for other uses : setPwmPeriod and setPwmLimit. PWM can also drive two different frequencies on two separate banks of 3 pins. For this feature look functions : setPwmPeriod0, setPwmPeriod1, setPwmLimit0 and setPwmLimit1.
+Pulse with modulation is available at 6 pins from 19-24 and has 16bits of precision. By default WeIO sets PWM frequency at 1000us and 8bit precision or from 0-255. This setup is well situated for driving LED lighting. Precision and frequency can be changed separately by calling additional functions for other uses : setPwmPeriod and setPwmLimit. PWM can also drive two different frequencies on two separate banks of 3 pins. For this feature please refer to functions : setPwmPeriod0, setPwmPeriod1, setPwmLimit0 and setPwmLimit1.
 ```javascript
 var count = 0;
 var mode = true; // fade in - true, fade out - false
@@ -186,109 +211,72 @@ function fader() {
 ```
 ***
 ## setPwmPeriod(period)
-Overrides default value of 20000ms to set new period value for whole 6 PWM pins. Period value must be superior than 0 and inferior than 65535.
-```python
-from weioLib.weioGpio import WeioGpio
-from weioLib.weioUserApi import attach
-import time
+Overrides default value of 1000us to set new period value for whole 6 PWM pins. Period value must be superior than 0 and inferior than 65535.
+```javascript
+var count = 0;
+var mode = true; // fade in - true, fade out - false
 
-def setup() :
-    attach.process(loop)
-    
-def loop() :
-    weio = WeioGpio()
-    weio.setPwmPeriod(10000)
-    while True:
-        print "fade in"
-        # count from 0 to 255 by 5
-        for i in xrange(0,256,5):
-            weio.pwmWrite(19,i)
-            weio.pwmWrite(20,i)
-            weio.pwmWrite(21,i)
-            time.sleep(0.03)
-        print "fade out"    
-        for i in xrange(0,256,5):
-            weio.pwmWrite(19,255-i)
-            weio.pwmWrite(20,255-i)
-            weio.pwmWrite(21,255-i)
-            time.sleep(0.03)
+function onWeioReady() {
+  setPwmPeriod(4000);
+  setInterval(function() {
+    // Do something every 20ms
+    fader();
+    }, 20);
+}
+
+function fader() {
+    if (mode) {
+        if (count < 256) {
+            count++;
+        } else {
+            mode = !mode;
+        }
+    } else {
+        if (count > 0) {
+            count--;
+        } else {
+            mode = !mode;
+        }
+    }
+    pwmWrite(20,count);
+}
 ```
 ***
 ## setPwmLimit(limit)
 Overrides default limit of 8bits for PWM precision. This value sets PWM counting upper limit and it's expressed as decimal value. This limit will be applied to all 6 PWM pins.
 ```python
-from weioLib.weioGpio import WeioGpio
-from weioLib.weioUserApi import attach
-import time
+var count = 0;
+var mode = true; // fade in - true, fade out - false
 
-def setup() :
-    attach.process(loop)
-    
-def loop() :
-    weio = WeioGpio()
-    weio.setPwmLimit(512)
-    while True:
-        print "fade in"
-        # count from 0 to 512 by 5
-        for i in xrange(0,512,5):
-            weio.pwmWrite(19,i)
-            weio.pwmWrite(20,i)
-            weio.pwmWrite(21,i)
-            time.sleep(0.03)
-        print "fade out"    
-        for i in xrange(0,512,5):
-            weio.pwmWrite(19,255-i)
-            weio.pwmWrite(20,255-i)
-            weio.pwmWrite(21,255-i)
-            time.sleep(0.03)
-```
+function onWeioReady() {
+  setPwmLimit(512);
+  setInterval(function() {
+    // Do something every 20ms
+    fader();
+    }, 20);
+}
+
+function fader() {
+    if (mode) {
+        if (count < 513) {
+            count++;
+        } else {
+            mode = !mode;
+        }
+    } else {
+        if (count > 0) {
+            count--;
+        } else {
+            mode = !mode;
+        }
+    }
+    pwmWrite(20,count);
+}```
 ***
 ## setPwmPeriod0(period) and setPwmPeriod1(period)
 Sets specific period frequencies on two different PWM banks. PWM0 bank refers to pins : 19,20,21 and PWM1 bank refers to pins : 22,23,24. See setPwmPeriod(period) function for more details.
 ***
 ## setPwmLimit0(limit) and setPwmLimit1(limit)
 Sets specific PWM limit precision on two different PWM banks. PWM0 bank refers to pins : 19,20,21 and PWM1 bank refers to pins : 22,23,24. See setPwmLimit(limit) function for more details.
-***
-## attachInterrupt(pin, mode, callback) and detachInterrupt(pin)
-Attaches signal interrupt on pin and calls given function each time when signal condition is fulfilled. Signal can fire interrupt on these conditions : signal is HIGH, signal is LOW, signal CHANGE, signal RISING and signal FALLING. There can be 8 interruptions declared. If you want to stop interruption on pin call detachInterruption(pin) function.
-Callback function that is provided will be filled in option by integer type of signal change that occurred. Use interruptType[iType] to decode integer in human readable format : RISING, FALLING,...
-
-```python
-from weioLib.weioGpio import WeioGpio
-from weioLib.weioUserApi import attach, FALLING, RISING, interruptType
-import time
-
-def setup() :
-    attach.process(testInterruptions)
-    
-def testInterruptions():
-    weio = WeioGpio()
-    
-    # attach interruption on pin 15, activate on Falling edge
-    # attach interruption on pin 30, activate on Rising edge
-    weio.attachInterrupt(15, FALLING, button0)
-    weio.attachInterrupt(30, RISING, button1)
-    
-    # sleep 10 seconds and test during this time
-    time.sleep(10)
-    
-    # detach interrupts
-    weio.detachInterrupt(15)
-    print ("interrupt on pin 15 detached")
-    weio.detachInterrupt(30)
-    print ("interrupt on pin 30 detached")
-    
-# This is attached callback to interrupt
-def button0(iType):
-    # callback receives "key", integer that can be decoded using
-    # inetrruptKey(key) to know if signal was Rising, Falling, etc...
-    print "Interruption    0 : " + interruptType[iType]
-    
-    
-def button1(iType):
-    # callback receives "key", integer that can be decoded using
-    # inetrruptKey(key) to know if signal was Rising, Falling, etc...
-    print "Interruption    1 : " + interruptType[iType]```
-  
- 
+*** 
    
