@@ -271,7 +271,8 @@ function fader() {
         }
     }
     pwmWrite(20,count);
-}```
+}
+```
 ***
 ## setPwmPeriod0(period) and setPwmPeriod1(period)
 Sets specific period frequencies on two different PWM banks. PWM0 bank refers to pins : 19,20,21 and PWM1 bank refers to pins : 22,23,24. See setPwmPeriod(period) function for more details.
