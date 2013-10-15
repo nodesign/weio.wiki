@@ -285,7 +285,7 @@ function fader() {
 ***
 ## setPwmLimit(limit)
 Overrides default limit of 8bits for PWM precision. This value sets PWM counting upper limit and it's expressed as decimal value. This limit will be applied to all 6 PWM pins.
-```python
+```javascript
 var count = 0;
 var mode = true; // fade in - true, fade out - false
 
