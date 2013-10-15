@@ -43,9 +43,9 @@ function onWeioReady() {
 }
 ```
 ## getConnectedUsers(callback)
-This function returns array of all connected users to the server. It's specially useful for communicate between users using WeIO as bridge. However as this function discovers some of client information user can ban it from python code or overload to specify output information. If function is banned then only empty string is returned. 
+This function returns array of all connected users to the server. It's specially useful for communication between clients using WeIO as bridge. However as this function discovers some of client information user can ban it or overload it to specify output information from python code. If function is banned then message warning message is sent to console.log. 
 
-GetConnectedUsers asks to provide callback function that will be called once WeIO board sent client information. Callback function arguments will be populated with dictionary that provides client information. See example below for all possible keys. These information are get from JS navigator object from each client, keys uuid and ip are defined by server and added to the dictionary.
+GetConnectedUsers asks to provide callback function that will be called once WeIO board sent client information. Callback function arguments will be populated with dictionary that provides client information. See example below for all possible keys. These information are got from JS navigator object from each client, keys uuid and ip are provided by server and added to the dictionary.
 ```javascript
 function onWeioReady() {
   $( "#myButton" ).click(function() {
