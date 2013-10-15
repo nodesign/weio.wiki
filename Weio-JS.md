@@ -54,8 +54,8 @@ In Javascript we can bind one event to this button and then turn one pin HIGH or
 ```javascript
 // actual state of html button, true - ON, false - OFF
 var buttonState = false;
-function onWeioReady() {
 
+function onWeioReady() {
   $( "#myButton" ).click(function() {
      if (buttonState) {
          digitalWrite(20,HIGH);
@@ -73,7 +73,8 @@ However you can make automatic blinking LED with calling setInterval JS function
 
 ```javascript
 var led = false; // false LOW, true HIGH
-$( document ).ready(function() {
+
+function onWeioReady() {
   setInterval(function() {
     // Do something every half second
     if (led) 
@@ -83,7 +84,7 @@ $( document ).ready(function() {
     // inverts variable state
     led = !led;
     }, 500);
-});
+}
 ```
 ***
 ## digitalRead(pin, callback)
@@ -91,13 +92,13 @@ Reads actual voltage on corresponding pin. WeIO inputs are 5V TOLERANT. There ar
 
 DigitalRead asks to provide callback function that will be called when WeIO board finish reading state on the pin. Callback function arguments will be populated with dictionary that provides pin number and pin state as information. This example with setInterval pooling is useful to check time to time pin state, if immediate reaction is needed than see attachInterrupt function.
 ```javascript
-$( document ).ready(function() {
+function onWeioReady() {
   setInterval(function() {
     // Do something every 100ms
         //pinCallback will be called when data arrives from server
         digitalRead(13, pinCallback);
     }, 100);
-});
+}
 
 function pinCallback(pinInput) {
     console.log("Pin number " + String(pinInput.pin) + " is in state " +  String(pinInput.data));
