@@ -78,8 +78,38 @@ function onWeioReady() {
   console.log(getMyUuid());
 }
 ```
+## talkTo(uuid, data)
+TalkTo delivers json object to connected client with specific uuid. In this example message is sent to itself.
+```javascript
+function onWeioReady() {
+    var myName = getMyUuid();
+    data = {};
+    data.info = "hello to myself";
+    talkTo(myName, data);
+}
 
- 
+function onMyInbox(data) {
+    console.log("Received from ", data.from);
+    console.log("Contents ", data.data);
+}
+```
+***
+## onMyInbox(data)
+OnMyInbox is callback function that will be called when some client sends message to actual uuid. This function works in pair with talkTo. OnMyInbox is receiving callback and talkTo sender function. In this example message is sent to itself.
+```javascript
+function onWeioReady() {
+    var myName = getMyUuid();
+    data = {};
+    data.info = "hello to myself";
+    talkTo(myName, data);
+}
+
+function onMyInbox(data) {
+    console.log("Received from ", data.from);
+    console.log("Contents ", data.data);
+}
+```
+***
 ## digitalWrite(pin, value)
 Sets voltage to +3.3V or Ground on corresponding pin. This function takes two parameters : pin number and it's state that can be HIGH = +3.3V or LOW = Ground.
 
