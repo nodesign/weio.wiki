@@ -41,7 +41,7 @@ def loop() :
 Sets input mode for digitalRead purpose. Available modes are : INPUT_HIGHZ, INPUT_PULLDOWN, INPUT_PULLUP
 This function activates pullups, pulldowns or high Z state on declared pins. If inputMode function is not called and digitalRead is performed pin state will be in high Z by default
 ```python
-from weioLib.weioUserApi import attach, INPUT_PULLDOWN
+from weioLib.weioUserApi import shared, attach, INPUT_PULLDOWN
 import time
 
 def setup() :
@@ -77,7 +77,7 @@ def loop() :
 ## pwmWrite(pin)
 Pulse with modulation is available at 6 pins from 19-24 and has 16bits of precision. By default WeIO sets PWM frequency at 20000ms and 8bit precision or from 0-255. This setup is well situated for driving LED lighting. Precision and frequency can be changed separately by calling additional functions for other uses : setPwmPeriod and setPwmLimit. PWM can also drive two different frequencies on two separate banks of 3 pins. For this feature look functions : setPwmPeriod0, setPwmPeriod1, setPwmLimit0 and setPwmLimit1.
 ```python
-from weioLib.weioUserApi import attach
+from weioLib.weioUserApi import shared, attach
 import time
 
 def setup() :
@@ -112,7 +112,7 @@ def setup() :
     
 def loop() :
     gpio = shared.gpio
-    weio.setPwmPeriod(10000)
+    gpio.setPwmPeriod(10000)
     while True:
         print "fade in"
         # count from 0 to 255 by 5
@@ -168,7 +168,7 @@ Attaches signal interrupt on pin and calls given function each time when signal 
 Callback function that is provided will be filled in option by integer type of signal change that occurred. Use interruptType[iType] to decode integer in human readable format : RISING, FALLING,...
 
 ```python
-from weioLib.weioUserApi import attach, FALLING, RISING, interruptType
+from weioLib.weioUserApi import shared, attach, FALLING, RISING, interruptType
 import time
 
 def setup() :
