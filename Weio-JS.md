@@ -51,16 +51,17 @@ function onWeioReady() {
 function printUsers(data) {
     var connections = data.data;
     for (var i in connections) {
+        var connection = connections[i];
         console.log("******************************************************");
-        console.log("Client appCodeName ",  connections[i].appCodeName);
-        console.log("Client appName ",      connections[i].appName);
-        console.log("Client appVersion ",   connections[i].appVersion);
-        console.log("Client cookieEnabled ",connections[i].cookieEnabled);
-        console.log("Client ip ",           connections[i].ip);
-        console.log("Client onLine ",       connections[i].onLine);
-        console.log("Client platform ",     connections[i].platform);
-        console.log("Client userAgent ",    connections[i].userAgent);
-        console.log("Client uuid ",         connections[i].uuid);
+        console.log("Client appCodeName ",  connection.appCodeName);
+        console.log("Client appName ",      connection.appName);
+        console.log("Client appVersion ",   connection.appVersion);
+        console.log("Client cookieEnabled ",connection.cookieEnabled);
+        console.log("Client ip ",           connection.ip);
+        console.log("Client onLine ",       connection.onLine);
+        console.log("Client platform ",     connection.platform);
+        console.log("Client userAgent ",    connection.userAgent);
+        console.log("Client uuid ",         connection.uuid);
     } 
 }
 ```
