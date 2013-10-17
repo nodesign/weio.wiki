@@ -1,12 +1,10 @@
 ## First steps - WeIO HTML & JS boilerplates
-This is html boilerplate for WeIO. Minimal dependencies are jQuery, sockJS and weioApi.
+This is html boilerplate for WeIO. WeIO includes dependencies : jQuery, sockJS and weioApi.
 
 ```html
 <!DOCTYPE html>
 <html lang="en">
-<script src="../../../libs/jquery/jquery-2.0.2.min.js"></script>
-<script src="../../../libs/sockJS/sockjs-0.3.min.js"></script>
-<script src="../../../libs/weio/weioApi.js"></script>
+<script data-main="../../../libs/weio" src="../../../libs/require.js"></script>
 
   <head >
     <title>My first Web app</title>
@@ -22,9 +20,7 @@ This is html boilerplate for WeIO. Minimal dependencies are jQuery, sockJS and w
 
 To test easily these examples create a new JS file (awesomeProject.js) and add line to html file just after other libraries :
 ```html
-<script src="../../../libs/jquery/jquery-2.0.2.min.js"></script>
-<script src="../../../libs/sockJS/sockjs-0.3.min.js"></script>
-<script src="../../../libs/weio/weioApi.js"></script>
+<script data-main="../../../libs/weio" src="../../../libs/require.js"></script>
 
 <script src="awesomeProject.js"></script>
 ```
