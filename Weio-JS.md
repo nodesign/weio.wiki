@@ -4,7 +4,7 @@ This is html boilerplate for WeIO. WeIO includes dependencies : jQuery, sockJS a
 ```html
 <!DOCTYPE html>
 <html lang="en">
-<script data-main="../../../libs/weio" src="../../../libs/require.js"></script>
+<script data-main="weioLibs/weio" src="weioLibs/require.js"></script>
 
   <head >
     <title>My first Web app</title>
