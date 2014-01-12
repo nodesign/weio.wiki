@@ -20,7 +20,7 @@ This is html boilerplate for WeIO. WeIO includes dependencies : jQuery, sockJS a
 
 To test easily these examples create a new JS file (awesomeProject.js) and add line to html file just after other libraries :
 ```html
-<script data-main="../../../libs/weio" src="../../../libs/require.js"></script>
+<script data-main="weioLibs/weio" src="weioLibs/require.js"></script>
 <script src="awesomeProject.js"></script>
 ```
 All examples below are written in awesomeProject.js file. For example this is "Hello world" in JS
