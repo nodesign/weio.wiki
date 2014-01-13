@@ -8,3 +8,6 @@ After WeIO has been plugged to electricity and AP LED diode is lit up it's possi
 Please fill in all fields. After setting up root password two additional services will be created : SSH access and SAMBA access. (note that ssh will be accessible by `ssh root@weio.local` but SAMBA will use `weio` username and the same password as root, these settings can be changed later)
 As the default DNS name is weio.local by choosing a new one WeIO will be accessible by somename.local.
 Finally choosing correct country will affect WiFi regional settings and channel settings for radio.
+![connect first time](http://www.we-io.net/downloads/doc/img/IDE.jpg)
+WeIO IDE environnement is now present on the screen. The next thing to do is to connect WeIO to your local WiFi network or so called STA network.
+![connect first time](http://www.we-io.net/downloads/doc/img/wifiChoose.jpg)
