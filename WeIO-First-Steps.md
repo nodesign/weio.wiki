@@ -11,4 +11,4 @@ Finally choosing correct country will affect WiFi regional settings and channel 
 ![connect first time](http://www.we-io.net/downloads/doc/img/IDE.jpg)
 WeIO IDE environnement is now present on the screen. The next thing to do is to connect WeIO to your local WiFi network or so called STA network.
 ![connect first time](http://www.we-io.net/downloads/doc/img/wifiChoose.jpg)
-Feel free to explore WeIO WiFi configuration and try to create your own networks or to connect to existants. Once WeIO connected to Internet it will update it's local time and date, updates will be accessibles and other objects or services on the network can be directly accessed.
+Feel free to explore WeIO WiFi configurator and try to create your own networks or to connect to existants. Once WeIO connected to Internet it will update it's local time and date, updates will be accessibles and other objects or services on the network can be directly accessed.
