@@ -105,28 +105,28 @@ def loop() :
 Overrides default value of 20000ms to set new period value for whole 6 PWM pins. Period value must be superior than 0 and inferior than 65535.
 ```python
 from weioLib.weioUserApi import attach, shared
-import time
+from weioLib.weioIO import *
 
 def setup() :
     attach.process(loop)
     
 def loop() :
-    gpio = shared.gpio
-    gpio.setPwmPeriod(10000)
+
+    setPwmPeriod(1000)
     while True:
         print "fade in"
         # count from 0 to 255 by 5
         for i in xrange(0,256,5):
-            gpio.pwmWrite(19,i)
-            gpio.pwmWrite(20,i)
-            gpio.pwmWrite(21,i)
-            time.sleep(0.03)
+            pwmWrite(19,i)
+            pwmWrite(20,i)
+            pwmWrite(21,i)
+            delay(30)
         print "fade out"    
         for i in xrange(0,256,5):
-            gpio.pwmWrite(19,255-i)
-            gpio.pwmWrite(20,255-i)
-            gpio.pwmWrite(21,255-i)
-            time.sleep(0.03)
+            pwmWrite(19,255-i)
+            pwmWrite(20,255-i)
+            pwmWrite(21,255-i)
+            delay(30)
 ```
 ***
 ## setPwmLimit(limit)
