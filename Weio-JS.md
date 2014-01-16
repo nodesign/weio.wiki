@@ -317,10 +317,10 @@ Sets specific period frequencies on two different PWM banks. PWM0 bank refers to
 ## setPwmLimit0(limit) and setPwmLimit1(limit)
 Sets specific PWM limit precision on two different PWM banks. PWM0 bank refers to pins : 19,20,21 and PWM1 bank refers to pins : 22,23,24. See setPwmLimit(limit) function for more details.
 *** 
-## startPackage() and stopPackage()
+## startPackaging() and stopPackage()
 Activate instruction buffering. In some cases it's more optimized to put a lot of instructions in one package and than send package. In that case for example instead sending 8 separate messages one packet will be send that contains 8 messages packed together. To start package buffering call startPackage() function. To send a package call sendPackage()
 ```javascript
-startPackage();
+startPackaging();
 for (var j=0; j<7; j++) {
     if (id>=j) {
         digitalWrite(pins[j], HIGH);
