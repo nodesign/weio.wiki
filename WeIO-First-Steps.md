@@ -12,14 +12,13 @@ Finally choosing correct country will affect WiFi regional settings and channel 
 WeIO IDE environnement is now present on the screen. The next thing to do is to connect WeIO to your local WiFi network or so called STA network.
 ![connect first time](http://www.we-io.net/downloads/doc/img/wifiChoose.jpg)
 Feel free to explore WeIO WiFi configurator and try to create your own networks or to connect to existants. Once WeIO connected to Internet it will update it's local time and date, updates will be accessibles and other objects or services on the network can be directly accessed.
-# My first project in Python with WeIO”
-We will see, how to create our first project. You need to create a new project on WeIo IDE environnement. 
+# Hello World, Python with WeIO”
+This example shows how to blink white light (by turning on RED, GREEN and BLUE LEDs at the same time). This is usual hello world program for electronics as they don't have screen to write "hello world".
+Create new project in WeIO IDE
 //////PHOTO//////
-Choose the name of your project, for exemple “LEDPYTHON”, select to stock this project in FLASH flies. 
 /////PHOTO/////
-Now your are created your first new project, you can see tow different files “main.py” and “index.html”. On this exemple, we will write only in main.py file. You can clicks on this file to open and write inside.
+In files tree you there are “main.py” and “index.html” files. As this exemple covers only Python language we will be interested in writing our example in main.py file. Click to open main.py
 ////PHOTO////
-
 On this files (main.py) you don’t need to change the lines 1 and 2, this are the weio library. After there is a setup function and myProcess function. myProcess function is call in the setup function per default there is print("Hello world") inside . Now you can try to click on play, we can read Hello word at the right of the screen in the console. 
 ///PHOTO////
 You can check in the same time, Board tab, Stats tab and Documentation tab. Now we will write our first program. we will use digitalWrite and delay function. The pins 18,19,20 are connected on the RGB LED on the board. We will write in the myProcess function:
