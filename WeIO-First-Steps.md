@@ -18,7 +18,9 @@ Create new project in WeIO IDE
 //////PHOTO//////
 In files tree you there are “main.py” and “index.html” files. As this exemple covers only Python language we will be interested in writing our example in main.py file. Click to open main.py
 ////PHOTO////
-On this files (main.py) you don’t need to change the lines 1 and 2, this are the weio library. After there is a setup function and myProcess function. myProcess function is call in the setup function per default there is print("Hello world") inside . Now you can try to click on play, we can read Hello word at the right of the screen in the console. 
+main.py is already created with a minimum code to start the programmation. Here is this code:
+```python
+
 ///PHOTO////
 You can check in the same time, Board tab, Stats tab and Documentation tab. Now we will write our first program. we will use digitalWrite and delay function. The pins 18,19,20 are connected on the RGB LED on the board. We will write in the myProcess function:
 ```python
