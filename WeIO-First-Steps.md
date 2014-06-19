@@ -20,39 +20,18 @@ In files tree you there are “main.py” and “index.html” files. As this ex
 ////PHOTO////
 main.py is already created with a minimum code to start the programmation. Here is this code:
 ```python
-from weioLib.weioIO import *
-from weioLib.weioUserApi import attach
+from weioLib.weioIO import *  ###weio library###
+from weioLib.weioUserApi import attach ###weio library###
 
 def setup():
     attach.process(myProcess)
     
-def myProcess():
+def myProcess(): ###myProcess is call by setup function###
     print("Hello world")
 ```
-
-///PHOTO////
-You can check in the same time, Board tab, Stats tab and Documentation tab. Now we will write our first program. we will use digitalWrite and delay function. The pins 18,19,20 are connected on the RGB LED on the board. We will write in the myProcess function:
-```python
-from weioLib.weioIO import *
-from weioLib.weioUserApi import attach
-
-def setup():
-    attach.process(myProcess)
-    
-def myProcess():
-    digitalWrite(18,0)
-    digitalWrite(19,0)
-    digitalWrite(20,0)
-    delay(1000)
-    digitalWrite(18,1)
-    digitalWrite(19,1)
-    digitalWrite(20,1)
-
-```
-In Python syntax we need to respect the tabulation. Look the next picture, when you write on the function you need to place one tabulation per line. You need to have the same code on this picture:
-////PHOTO////
-Now click on PLAY button, and look your WeIO, the led is white  during 1 second. Delay function is in milliseconds, and to have white color you need to command the RED color, GREEN color and BLUE color with digitalWrite function. 
-Now we can add-on  “while” function in the myProcess function to create a loop. The syntax in Python is “while True : ” you need to add-on a tabulation inside while True to respect the Python syntax and we will write a new delay in the end to shutdown the led during 1s before to restart. Now your code is like this :
+This exemple show how to blink the LED on the board.The syntax of the function to do this is digitalWrite(PIN,Value). It's possible to have white color with control blue, green and red color on the LED.
+The pins 18,19 and 20 is directly connect with LED on the board.
+In the programme, "while True" allows to loop and delay allows to break during the time set in millisecond. 
 ```python
 from weioLib.weioIO import *
 from weioLib.weioUserApi import attach
