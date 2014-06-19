@@ -20,6 +20,15 @@ In files tree you there are “main.py” and “index.html” files. As this ex
 ////PHOTO////
 main.py is already created with a minimum code to start the programmation. Here is this code:
 ```python
+from weioLib.weioIO import *
+from weioLib.weioUserApi import attach
+
+def setup():
+    attach.process(myProcess)
+    
+def myProcess():
+    print("Hello world")
+```
 
 ///PHOTO////
 You can check in the same time, Board tab, Stats tab and Documentation tab. Now we will write our first program. we will use digitalWrite and delay function. The pins 18,19,20 are connected on the RGB LED on the board. We will write in the myProcess function:
