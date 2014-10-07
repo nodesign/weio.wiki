@@ -1,6 +1,8 @@
 ### Install Python prerequisites
 `pip install tornado`
+
 `pip install sockjs-tornado`
+
 `pip install pyserial`
 
 ### Clone the repo
