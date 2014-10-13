@@ -11,6 +11,12 @@
 ### Go to WeIO dir
 `cd weio`
 
+### Change `config.weio`
+Replace the line
+`"first_time_run": "NO"`
+with
+`"first_time_run": "YES"`
+
 ### Run the server
 `python weioServer.py`
 
