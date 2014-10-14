@@ -1,9 +1,14 @@
 ### Install Python prerequisites
-`pip install tornado`
+Python requirements for WeIO are following:
+`drasko@Lenin:~/weio$ cat requirements.txt 
+tornado
+sockjs-tornado
+pyserial
+futures`
 
-`pip install sockjs-tornado`
+Use `pip` to install them, and this can be done in one go:
 
-`pip install pyserial`
+`pip install -r requirements.txt`
 
 ### Clone the repo
 `git clone https://github.com/nodesign/weio.git`
