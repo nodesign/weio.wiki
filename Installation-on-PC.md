@@ -1,4 +1,6 @@
 ### Install Python prerequisites
+N.B. Python version used is `2.7`
+
 Python requirements for WeIO are following:
 ```
 drasko@Lenin:~/weio$ cat requirements.txt 
@@ -7,9 +9,7 @@ sockjs-tornado
 pyserial
 futures
 ```
-
 Use `pip` to install them, and this can be done in one go:
-
 `pip install -r requirements.txt`
 
 ### Clone the repo
