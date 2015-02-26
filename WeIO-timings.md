@@ -44,7 +44,7 @@ Anyway, writing *string += string* instead of *string.join* allow to reduce the 
 The LPC communicates with the AR9331 through a USB CDC stream. In the code, it looks like a serial port, and a baudrate is defined. (https://github.com/nodesign/weio/blob/next/IoTPy/pyuper/ioboard.py#L57).
 In the case of a CDC stream, this value is useless and meaningless. Practically, the communication will be as higher as possible. Both AR9331 and LPC are USB 2.0 full speed compliant. That means that the USB bus speed is 1.5MBps. The CDC stream uses a bulk transfert type, which has a maximum allowed bandwidth of 1.2MBps. (bandwidth and latency not guaranteed). 1.2MBps is then theorically the maximum transfert rate. Bulk transfert are known to be really fast, especially when there's no other devices (or no other transfert) on the bus.
 
-## Some usefull links
+### Some usefull links
 http://processors.wiki.ti.com/index.php/USB_CDC_Benchmarking
 http://christopherpeplin.com/2012/02/bulk-usb-throughput
 https://jakevdp.github.io/blog/2014/05/09/why-python-is-slow
