@@ -40,6 +40,55 @@ I've found that encode_sfp (https://github.com/nodesign/weio/blob/next/IoTPy/pyu
 Even if *string.join* should be used instead of *string += string*, it is slower. It's probably caused by the memory allocation, well explained here (https://paolobernardi.wordpress.com/2012/11/06/python-string-concatenation-vs-list-join/). 
 Anyway, writing *string += string* instead of *string.join* allow to reduce the latency between commands from 760us to 530us.
 
+### Measure of the function stack
+The goal is to test the latency between commands depending from where it is sent. The function stack, for digitalWrite, is the following:
+- *weioLib/weioIO.py -> digitalWrite(…)* (1) https://github.com/nodesign/weio/blob/next/weioLib/weioIO.py#L108
+- *weioLib/weioGpio.py -> digitalWrite(…)* (2) https://github.com/nodesign/weio/blob/next/weioLib/weioGpio.py#L118
+- *IoTPy/pyuper/gpio.py -> write(…)* (3) https://github.com/nodesign/weio/blob/next/IoTPy/pyuper/gpio.py#L103
+- *IoTPy/pyuper/ioboard.py -> encode_sfp(…)* (4) https://github.com/nodesign/weio/blob/next/IoTPy/pyuper/ioboard.py#L130
+- *IoTPy/pyuper/ioboard.py -> uper_io(…)* (5) https://github.com/nodesign/weio/blob/next/IoTPy/pyuper/ioboard.py#L200
+
+In every case, the command sent is *digitalWrite(0, 0)*, which is the SFP command *\xd4\x00\x03\x04\x14\x00*. This command takes 176us to be executed by the LPC. 
+
+When the commands are sent via a user program, the delay between the commands is **~816us**.
+
+**(4)** When the commands are hardcoded in *encode_sfp*, the delay is reduced to **~400us**.
+
+**(3.1)** When *gpio.write* is modified like this:
+```
+        self.board.uper_io(0, '\xd4\x00\x03\x04\x14\x00')
+```
+in IoTPy/pyuper/gpio.py at line 113, the delay between commands is reduced to **~184us**
+
+**(3.2)** When *gpio.write* is modified like this:
+```
+        self.board.ser.write('\xd4\x00\x03\x04\x14\x00')
+```
+in IoTPy/pyuper/gpio.py at line 113, the delay between commands is reduced to **~152us**
+
+**(2)** When *digitalWrite* is modified like this:
+```
+        gpio.board.ser.write('\xd4\x00\x03\x04\x14\x00')
+```
+in weioLib/weioGpio.py at line 123, the delay between commands is reduced to **~120us**
+
+**(1)** When *digitalWrite* is modified like this:
+```
+        return gpio.mainGpio[pin].board.ser.write('\xd4\x00\x03\x04\x14\x00')
+```
+in weioLib/weioIO.py at line 103, the delay between commands is reduced to **~64us**
+
+To summarize all these measurments:
+- Time needed to encode a SFP command is about **416us** (816us - 400us)
+- Time needed to execute the *uper_io* function is about **216us** (400us - 184us)
+- Time needed to execute the *write* function is about **32us** (184us - 152us)
+- Time needed to execute the *digitalWrite* function in weioGpio.py is about **32us** (152us - 120us)
+- Time needed to execute the *digitalWrite* function in weioIO.py is about **56us** (120us - 64us)
+
+*digitalWrite* and *write* only wrap the commands. There's not much processing in these functions. So it's strange to measure an average of 40us only to jump from a function to another. This time seems to be the time needed for the stack management.
+It's also strange to measure 216us only for the execution of *uper_io*, since this function basically only have to send data on the serial port…
+
+
 ### About the baudrate in IoTPy
 The LPC communicates with the AR9331 through a USB CDC stream. In the code, it looks like a serial port, and a baudrate is defined. (https://github.com/nodesign/weio/blob/next/IoTPy/pyuper/ioboard.py#L57).
 In the case of a CDC stream, this value is useless and meaningless. Practically, the communication will be as higher as possible. Both AR9331 and LPC are USB 2.0 full speed compliant. That means that the USB bus speed is 1.5MBps. The CDC stream uses a bulk transfert type, which has a maximum allowed bandwidth of 1.2MBps. (bandwidth and latency not guaranteed). 1.2MBps is then theorically the maximum transfert rate. Bulk transfert are known to be really fast, especially when there's no other devices (or no other transfert) on the bus.
