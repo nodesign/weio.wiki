@@ -77,7 +77,7 @@ in weioLib/weioGpio.py at line 123, the delay between commands is reduced to **~
         return gpio.mainGpio[pin].board.ser.write('\xd4\x00\x03\x04\x14\x00')
 ```
 in weioLib/weioIO.py at line 103, the delay between commands is reduced to **~64us**.
-- Note **(1)**: https://github.com/ks156/weio/commit/fc01a7c8c1218c84eba8a059966752f0f3ec8f40*. With this change, the delay between commands is about 100us, and the GPIO frequency (digitalWrite) is ~3.57kHz)
+- Note **(1)**: [abeb560](https://github.com/ks156/weio/commit/fc01a7c8c1218c84eba8a059966752f0f3ec8f40). With this change, the delay between commands is about 100us, and the GPIO frequency (digitalWrite) is ~3.57kHz)
 
 To summarize all these measurments:
 - Time needed to encode a SFP command is about **416us** (816us - 400us)
