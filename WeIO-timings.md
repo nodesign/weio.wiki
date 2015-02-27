@@ -86,7 +86,7 @@ To summarize all these measurments:
 - Time needed to execute the *digitalWrite* function in weioIO.py is about **56us** (120us - 64us)
 
 *digitalWrite* and *write* only wrap the commands. There's not much processing in these functions. So it's strange to measure an average of 40us only to jump from a function to another. This time seems to be the time needed for the stack management.
-It's also strange to measure 216us only for the execution of *uper_io*, since this function basically only have to send data on the serial port…
+It's also strange to measure 216us only for the execution of *uper_io*, since this function basically only has to send data on the serial port…
 
 
 ### About the baudrate in IoTPy
