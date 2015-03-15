@@ -14,6 +14,6 @@
     - [Installation on PC](https://github.com/nodesign/weio/wiki/Installation-on-PC)
     - [OpenWrt Compilation](https://github.com/nodesign/weio/wiki/OpenWrt-Compilation)
     - [Cross-compiling Python Packages](https://github.com/nodesign/weio/wiki/Cross-Compiling-Py)
-    - [JS - Python Communication](https://github.com/nodesign/weio/wiki/JS---Python-Communication)
+    - [JS - Python Communication](https://github.com/nodesign/weio/wiki/JS-Python-Communication)
     - TODO
   - [Core Dev Team](https://github.com/nodesign/weio/wiki/Core-Dev-Team)
