@@ -1,19 +1,19 @@
-- [Home](https://github.com/nodesign/weioWiki/wiki)
-- [WeIO Recovery - Manual Update](https://github.com/nodesign/weioWiki/wiki/WeIO-Recovery)
+- [Home](https://github.com/nodesign/weio/wiki)
+- [WeIO Recovery - Manual Update](https://github.com/nodesign/weio/wiki/WeIO-Recovery)
 - Misc
-  - [Creating Documentation With Flatdoc](https://github.com/nodesign/weioWiki/wiki/Creating-Documentation-With-Flatdoc)
+  - [Creating Documentation With Flatdoc](https://github.com/nodesign/weio/wiki/Creating-Documentation-With-Flatdoc)
 - Developer Pages
-  - [Introduction](https://github.com/nodesign/weioWiki/wiki/Detailed-Intro)
+  - [Introduction](https://github.com/nodesign/weio/wiki/Detailed-Intro)
   - Hardware
-    - [Architecture](https://github.com/nodesign/weioWiki/wiki/HW-Architecture)
-    - [Features](https://github.com/nodesign/weioWiki/wiki/HW-Features)
+    - [Architecture](https://github.com/nodesign/weio/wiki/HW-Architecture)
+    - [Features](https://github.com/nodesign/weio/wiki/HW-Features)
     - TODO
   - Software
-    - [Architecture](https://github.com/nodesign/weioWiki/wiki/SW-Architecture)
-    - [Features](https://github.com/nodesign/weioWiki/wiki/SW-Features)
-    - [Installation on PC](https://github.com/nodesign/weioWiki/wiki/Installation-on-PC)
-    - [OpenWrt Compilation](https://github.com/nodesign/weioWiki/wiki/OpenWrt-Compilation)
-    - [Cross-compiling Python Packages](https://github.com/nodesign/weioWiki/wiki/Cross-Compiling-Py)
-    - [JS - Python Communication](https://github.com/nodesign/weioWiki/wiki/JS---Python-Communication)
+    - [Architecture](https://github.com/nodesign/weio/wiki/SW-Architecture)
+    - [Features](https://github.com/nodesign/weio/wiki/SW-Features)
+    - [Installation on PC](https://github.com/nodesign/weio/wiki/Installation-on-PC)
+    - [OpenWrt Compilation](https://github.com/nodesign/weio/wiki/OpenWrt-Compilation)
+    - [Cross-compiling Python Packages](https://github.com/nodesign/weio/wiki/Cross-Compiling-Py)
+    - [JS - Python Communication](https://github.com/nodesign/weio/wiki/JS---Python-Communication)
     - TODO
-  - [Core Dev Team](https://github.com/nodesign/weioWiki/wiki/Core-Dev-Team)
+  - [Core Dev Team](https://github.com/nodesign/weio/wiki/Core-Dev-Team)
