@@ -3,7 +3,7 @@
 - [Supported Hardware](https://github.com/nodesign/weio/wiki/Supported-hardware)
 - Misc
   - [Creating Documentation With Flatdoc](https://github.com/nodesign/weio/wiki/Creating-Documentation-With-Flatdoc)
-  - [WeIO UPER Timings](https://github.com/nodesign/weio/wiki/WeIO-timings)
+  - [WeIO Timings](https://github.com/nodesign/weio/wiki/WeIO-timings)
 - Developer Pages
   - [Introduction](https://github.com/nodesign/weio/wiki/Detailed-Intro)
   - Hardware
