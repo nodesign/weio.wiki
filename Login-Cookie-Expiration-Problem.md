@@ -9,3 +9,10 @@ Note, this is just a tmp solution , when you reboot your board your time will be
 /etc/config/system and set your timezone (CET-1CEST,M3.5.0,M10.5.0/3) on this line
 https://github.com/nodesign/weio/blob/next/openWrt/files/etc/config/system#L4
 and reboot your board
+
+@nmarcetic: This is not bad
+http://stackoverflow.com/questions/12383697/tornado-secure-cookie-expiration-aka-secure-session-cookie
+whit this we will relay on browser session , when you close your browser your session will be lost, and you don't have our user cookies set by WeIO any more (you will not send expired cookies to Tornado). This is similar to your proposal but more secure, we are not hacking anything just relay on session
+nmarcetic March 8 2015  
+But with this approach also you must have correct time/date
+I like this Tornado secure cookie approach its similar to token authentication, and i would not change anything.
