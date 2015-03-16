@@ -1,6 +1,8 @@
 - [Home](https://github.com/nodesign/weio/wiki)
 - [WeIO Recovery - Manual Update](https://github.com/nodesign/weio/wiki/WeIO-Recovery)
 - [Supported Hardware](https://github.com/nodesign/weio/wiki/Supported-hardware)
+- Troubleshooting
+  - [Login Cookie Expiration](https://github.com/nodesign/weio/wiki/Login-Cookie-Expiration-Problem)
 - Misc
   - [Creating Documentation With Flatdoc](https://github.com/nodesign/weio/wiki/Creating-Documentation-With-Flatdoc)
   - [WeIO Timings](https://github.com/nodesign/weio/wiki/WeIO-timings)
