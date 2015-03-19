@@ -1,6 +1,6 @@
 # Sensors
 
-- **Tilt sensor RBS 04 02 00**: A tilt sensor can measure the tilting in often two axes of a reference plane in two axes. In contrast, a full motion would use at least three axes and often additional sensors. One way to measure tilt angle with reference to the earths ground plane, is to use an accelerometer.  
+- **Tilt sensor RBS 04 02 00**: A tilt sensor can measure the tilting in often two axes of a reference plane in two axes. In contrast, a full motion would use at least three axes and often additional sensors. One way to measure tilt angle with reference to the earths ground plane, is to use an accelerometer. [Datasheet link](http://docs-europe.electrocomponents.com/webdocs/066c/0900766b8066cdef.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/tilt-sensor-RBS-04-02-00.jpg"  width="300"></p>
 
 - **Push-Button FSM101**: A push-button or switch is a component which controls the open-ness or closed-ness of an electric circuit. They allow control over current flow in a circuit (without having to actually get in there and manually cut or splice the wires). Switches are critical components in any circuit which requires user interaction or control.
