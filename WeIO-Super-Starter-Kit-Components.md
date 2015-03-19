@@ -19,7 +19,7 @@ Potentiometers are commonly used to control electrical devices such as volume co
 - **Potentiometer linear PTA2043-2015DPB103**: A linear taper potentiometer (linear describes the electrical characteristic of the device, not the geometry of the resistive element) has a resistive element of constant cross-section, resulting in a device where the resistance between the contact (wiper) and one end terminal is proportional to the distance between them. Linear taper potentiometers are used when the division ratio of the potentiometer must be proportional to the angle of shaft rotation (or slider position), for example, controls used for adjusting the centering of the display on an analog cathode-ray oscilloscope. Precision potentiometers have an accurate relationship between resistance and slider position.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-Linear-PTA2043-2015DPB103.jpg" width="400" ></p>
 
-- Vibrations sensor LDTM-028K: s a flexible component comprising a 28 μm thick piezoelectric PVDF polymer film with screen-printed Ag-ink electrodes, laminated to a 0.125 mm polyester
+- **Vibrations sensor LDTM-028K**: s a flexible component comprising a 28 μm thick piezoelectric PVDF polymer film with screen-printed Ag-ink electrodes, laminated to a 0.125 mm polyester
 substrate, and fitted with two crimped contacts.
 As the piezo film is displaced from the mechanical neutral axis, bending creates very high strain within the piezopolymer and therefore high voltages are generated. When the assembly is deflected by direct contact, the device acts as a flexible "switch", and the generated output is sufficient to trigger MOSFET or CMOS stages directly. If the assembly is supported by its contacts and left to vibrate "in free space" (with the inertia of the clamped/free beam creating bending stress), the device will behave as an
 accelerometer or vibration sensor. Adding mass, or altering the free length of the element by
@@ -27,7 +27,7 @@ clamping, can change the resonant frequency and sensitivity of the sensor to sui
 sensitivity at low frequencies.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Vibrations-sensor-LDTM-028K.jpg" width="400" ></p>
 
-- Infrared proximity sensor GP2Y0A21YK0F: A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.  
+- **Infrared proximity sensor GP2Y0A21YK0F**: A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.  
 A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. The object being sensed is often referred to as the proximity sensor's target. Different proximity sensor targets demand different sensors. For example, a capacitive or photoelectric sensor might be suitable for a plastic target; an inductive proximity sensor always requires a metal target.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Infrared-proximity-sensor-GP2Y0A21YK0F.jpg" width="400" ></p>
 
@@ -50,24 +50,33 @@ Frequently, a Hall sensor is combined with circuitry that allows the device to a
 
 
 # Actuators
-- Servo motor: 
-- DC motor
-- LEDs (green, yellow, red) 3mm x 5
-- LEDs (green, yellow, red, blue) 10mm x 1 each
-- RGB LED 5mm
-- High power LED strip
-- Buzzer PB305-RO
+
+- **Servo motor**: A servomotor is a rotary actuator that allows for precise control of angular position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.  
+Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.  
+
+- **DC motor**: A DC motor is any of a class of electrical machines that converts direct current electrical power into mechanical power. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. Most types produce rotary motion; a linear motor directly produces force and motion in a straight line.  
+
+- **LEDs (green, yellow, red) 3mm**: A light-emitting diode (LED) is a two-lead semiconductor light source. It is a pn-junction diode, which emits light when activated.[4] When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor.  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/LED3mm.jpg" width="400" ></p>
+
+- **LEDs (green, yellow, red, blue) 10mm**:  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/10mmLED.jpg" width="400" ></p>
+
+- **RGB LED 5mm**:
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rgbLED.jpg" width="400" ></p>
+- **High power LED strip**:
+- **Buzzer PB305-RO**:
 
 # Components
-- Resistors (150, 1k, 10k, 100k, 1M, 10M):
-- Capacitors (100 pico / 100 nano / 1 & 10 & 100 micro F):
-- Breadboard: 
-- Wirings kit:
-- Power transistor TIP102: 
-- Transistor 2N2222AG:
-- Darlington array ULN2803AN:
-- Serial to parallel M74HC595
-- Op-Amplifier LM358
-- Diode 1N4934 x 10
-- H-bridge motor driver L293D 
-- Magnet
+- **Resistors (150, 1k, 10k, 100k, 1M, 10M)**:
+- **Capacitors (100 pico / 100 nano / 1 & 10 & 100 micro F)**:
+- **Breadboard**: 
+- **Wirings kit**:
+- **Power transistor TIP102**: 
+- **Transistor 2N2222AG**:
+- **Darlington array ULN2803AN**:
+- **Serial to parallel M74HC595**:
+- **Op-Amplifier LM358**:
+- **Diode 1N4934**:
+- **H-bridge motor driver L293D**:
+- **Magnet**:
