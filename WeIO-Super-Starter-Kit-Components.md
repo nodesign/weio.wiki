@@ -27,10 +27,11 @@ clamping, can change the resonant frequency and sensitivity of the sensor to sui
 sensitivity at low frequencies.  
 <img src="https://github.com/manuIO/weioImages/blob/master/Vibrations-sensor-LDTM-028K.jpg" align="center" width="400" >
 
-- Infrared proximity sensor GP2Y0A21YK0F:  
+- Infrared proximity sensor GP2Y0A21YK0F: A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.  
+A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. The object being sensed is often referred to as the proximity sensor's target. Different proximity sensor targets demand different sensors. For example, a capacitive or photoelectric sensor might be suitable for a plastic target; an inductive proximity sensor always requires a metal target.  
 <img src="https://github.com/manuIO/weioImages/blob/master/Infrared-proximity-sensor-GP2Y0A21YK0F.jpg" align="center" width="400" >
 
-- Humidity & temperature sensor DHT11:  
+- **Humidity & temperature sensor DHT11**: The DHT11 is a basic, ultra low-cost digital temperature and humidity sensor. It uses a capacitive humidity sensor and a thermistor to measure the surrounding air, and spits out a digital signal on the data pin (no analog input pins needed). Its fairly simple to use, but requires careful timing to grab data. The only real downside of this sensor is you can only get new data from it once every 2 seconds, so when using our library, sensor readings can be up to 2 seconds old.  
 <img src="https://github.com/manuIO/weioImages/blob/master/Humidity-temperature-sensor-DHT11.jpg" align="center" width="400" >
 
 - **Barometric pressure sensor BMP180**: This precision sensor from Bosch is the best low-cost sensing solution for measuring barometric pressure and temperature. Because pressure changes with altitude you can also use it as an altimeter! The sensor is soldered onto a PCB with a 3.3V regulator, I2C level shifter and pull-up resistors on the I2C pins.  
