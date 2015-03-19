@@ -28,7 +28,9 @@ Potentiometers are commonly used to control electrical devices such as volume co
 - Humidity & temperature sensor DHT11:  
 <img src="https://github.com/manuIO/weioImages/blob/master/Humidity-temperature-sensor-DHT11.jpg" align="center" width="400" >
 
-- Barometric pressure sensor BMP180:  
+- **Barometric pressure sensor BMP180**: This precision sensor from Bosch is the best low-cost sensing solution for measuring barometric pressure and temperature. Because pressure changes with altitude you can also use it as an altimeter! The sensor is soldered onto a PCB with a 3.3V regulator, I2C level shifter and pull-up resistors on the I2C pins.  
+The BMP180 is the next-generation of sensors from Bosch, and replaces the BMP085. The good news is that it is completely identical to the BMP085 in terms of firmware/software/interfacing - you can use our BMP085 tutorial and any example code/libraries as a drop-in replacement.  
+This board is 5V compliant - a 3.3V regulator and a i2c level shifter circuit is included so you can use this sensor safely with 5V logic and power.  
 <img src="https://github.com/manuIO/weioImages/blob/master/Barometric-pressure-sensor-BMP180.jpg" align="center" width="400" >
 
 - Rotary encoder 24 positions:  
