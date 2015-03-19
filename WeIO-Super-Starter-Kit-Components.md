@@ -3,15 +3,17 @@
 - **Tilt sensor RBS 04 02 00**: A tilt sensor can measure the tilting in often two axes of a reference plane in two axes. In contrast, a full motion would use at least three axes and often additional sensors. One way to measure tilt angle with reference to the earths ground plane, is to use an accelerometer.  
 <img src="https://github.com/manuIO/weioImages/blob/master/tilt-sensor-RBS-04-02-00.jpg" align="center" width="400">
 
-- **Button FSM101**: A switch is a component which controls the open-ness or closed-ness of an electric circuit. They allow control over current flow in a circuit (without having to actually get in there and manually cut or splice the wires). Switches are critical components in any circuit which requires user interaction or control.
+- **Push-Button FSM101**: A push-button or switch is a component which controls the open-ness or closed-ness of an electric circuit. They allow control over current flow in a circuit (without having to actually get in there and manually cut or splice the wires). Switches are critical components in any circuit which requires user interaction or control.
 A switch can only exist in one of two states: open or closed. In the off state, a switch looks like an open gap in the circuit. This, in effect, looks like an open circuit, preventing current from flowing.
 In the on state, a switch acts just like a piece of perfectly-conducting wire. A short. This closes the circuit, turning the system “on” and allowing current to flow unimpeded through the rest of the system.   
 <img src="https://github.com/manuIO/weioImages/blob/master/Button-FSM101.jpg" align="center" width="400" >
 
-- **Photoresistor CE5-09**:  
+- **Photoresistor CE5-09**: A photoresistor or light-dependent resistor (LDR) or photocell is a light-controlled variable resistor. The resistance of a photoresistor decreases with increasing incident light intensity; in other words, it exhibits photoconductivity. A photoresistor can be applied in light-sensitive detector circuits, and light- and dark-activated switching circuits.    
 <img src="https://github.com/manuIO/weioImages/blob/master/Photoresistor-CE5-09.jpg" align="center" width="400" >
 
-- Potentiometer round P160KN-0QC15B10K:  
+- **Potentiometer round P160KN-0QC15B10K**: A potentiometer, informally a pot, is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.  
+The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential (voltage); the component is an implementation of the same principle, hence its name.  
+Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment. Potentiometers operated by a mechanism can be used as position transducers, for example, in a joystick. Potentiometers are rarely used to directly control significant power (more than a watt), since the power dissipated in the potentiometer would be comparable to the power in the controlled load.   
 <img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-round-P160KN-0QC15B10K.jpg" align="center" width="400" >
 
 - Potentiometer linear PTA2043-2015DPB103:  
