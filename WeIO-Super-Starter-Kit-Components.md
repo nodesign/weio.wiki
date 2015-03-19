@@ -1,12 +1,12 @@
 # Sensors
 
 - **Tilt sensor RBS 04 02 00**: A tilt sensor can measure the tilting in often two axes of a reference plane in two axes. In contrast, a full motion would use at least three axes and often additional sensors. One way to measure tilt angle with reference to the earths ground plane, is to use an accelerometer.  
-<img src="https://github.com/manuIO/weioImages/blob/master/tilt-sensor-RBS-04-02-00.jpg" align="center" width="400">
+<img src="https://github.com/manuIO/weioImages/blob/master/tilt-sensor-RBS-04-02-00.jpg" align="center" width="400">  
 
 - **Push-Button FSM101**: A push-button or switch is a component which controls the open-ness or closed-ness of an electric circuit. They allow control over current flow in a circuit (without having to actually get in there and manually cut or splice the wires). Switches are critical components in any circuit which requires user interaction or control.
 A switch can only exist in one of two states: open or closed. In the off state, a switch looks like an open gap in the circuit. This, in effect, looks like an open circuit, preventing current from flowing.
 In the on state, a switch acts just like a piece of perfectly-conducting wire. A short. This closes the circuit, turning the system “on” and allowing current to flow unimpeded through the rest of the system.   
-<img src="https://github.com/manuIO/weioImages/blob/master/Button-FSM101.jpg" align="center" width="400" >
+<img src="https://github.com/manuIO/weioImages/blob/master/Button-FSM101.jpg" align="center" width="400">  
 
 - **Photoresistor CE5-09**: A photoresistor or light-dependent resistor (LDR) or photocell is a light-controlled variable resistor. The resistance of a photoresistor decreases with increasing incident light intensity; in other words, it exhibits photoconductivity. A photoresistor can be applied in light-sensitive detector circuits, and light- and dark-activated switching circuits.    
 <img src="https://github.com/manuIO/weioImages/blob/master/Photoresistor-CE5-09.jpg" align="center" width="400" >
@@ -16,10 +16,15 @@ The measuring instrument called a potentiometer is essentially a voltage divider
 Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment. Potentiometers operated by a mechanism can be used as position transducers, for example, in a joystick. Potentiometers are rarely used to directly control significant power (more than a watt), since the power dissipated in the potentiometer would be comparable to the power in the controlled load.   
 <img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-round-P160KN-0QC15B10K.jpg" align="center" width="400" >
 
-- Potentiometer linear PTA2043-2015DPB103:  
-<img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-Linear-PTA2043-2015DPB103.jpg" align="center" width="400" >
+- **Potentiometer linear PTA2043-2015DPB103**: A linear taper potentiometer (linear describes the electrical characteristic of the device, not the geometry of the resistive element) has a resistive element of constant cross-section, resulting in a device where the resistance between the contact (wiper) and one end terminal is proportional to the distance between them. Linear taper potentiometers are used when the division ratio of the potentiometer must be proportional to the angle of shaft rotation (or slider position), for example, controls used for adjusting the centering of the display on an analog cathode-ray oscilloscope. Precision potentiometers have an accurate relationship between resistance and slider position.  
+<img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-Linear-PTA2043-2015DPB103.jpg" align="center" width="400" >  
 
-- Vibrations sensor LDTM-028K:
+- Vibrations sensor LDTM-028K: s a flexible component comprising a 28 μm thick piezoelectric PVDF polymer film with screen-printed Ag-ink electrodes, laminated to a 0.125 mm polyester
+substrate, and fitted with two crimped contacts.
+As the piezo film is displaced from the mechanical neutral axis, bending creates very high strain within the piezopolymer and therefore high voltages are generated. When the assembly is deflected by direct contact, the device acts as a flexible "switch", and the generated output is sufficient to trigger MOSFET or CMOS stages directly. If the assembly is supported by its contacts and left to vibrate "in free space" (with the inertia of the clamped/free beam creating bending stress), the device will behave as an
+accelerometer or vibration sensor. Adding mass, or altering the free length of the element by
+clamping, can change the resonant frequency and sensitivity of the sensor to suit specific applications. Multi-axis response can be achieved by positioning the mass off center. The LDTM-028K is a vibration sensor where the sensing element comprises a cantilever beam loaded by an additional mass to offer high
+sensitivity at low frequencies.  
 <img src="https://github.com/manuIO/weioImages/blob/master/Vibrations-sensor-LDTM-028K.jpg" align="center" width="400" >
 
 - Infrared proximity sensor GP2Y0A21YK0F:  
