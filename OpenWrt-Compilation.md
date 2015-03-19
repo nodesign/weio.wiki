@@ -35,7 +35,7 @@ make -j 4
 ```
 
 - Copy the update to an SD card
-Navigate to the folder `openwrt/bin` and look for a file `openwrt-ar71xx-generic-weio-squashfs-sysupgrade.bin`. Copy it to the SD card and rename it to `weio_recovery.bin`.
+  Navigate to the folder `openwrt/bin` and look for a file `openwrt-ar71xx-generic-weio-squashfs-sysupgrade.bin`. Copy it to the SD card and rename it to `weio_recovery.bin`.
 
 - Update the board
-Plug the SD card to the board, and hold the Soft Reset button while applying power via USB. U-boot will automatically update the board with the newest firmware.
+  Plug the SD card to the board, and hold the Soft Reset button while applying power via USB. U-boot will automatically update the board with the newest firmware.
