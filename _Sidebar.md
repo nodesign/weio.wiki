@@ -1,6 +1,7 @@
 - [Home](https://github.com/nodesign/weio/wiki)
 - [WeIO Recovery - Manual Update](https://github.com/nodesign/weio/wiki/WeIO-Recovery)
 - [Supported Hardware](https://github.com/nodesign/weio/wiki/Supported-hardware)
+- [WeIO Super Starter Kit Components](https://github.com/nodesign/weio/wiki/WeIO-Super-Starter-Kit-Components)
 - Troubleshooting
   - [Login Cookie Expiration](https://github.com/nodesign/weio/wiki/Login-Cookie-Expiration-Problem)
 - Misc
