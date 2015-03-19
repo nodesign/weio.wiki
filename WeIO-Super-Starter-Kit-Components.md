@@ -9,15 +9,15 @@ In the on state, a switch acts just like a piece of perfectly-conducting wire. A
 <img src="https://github.com/manuIO/weioImages/blob/master/Button-FSM101.jpg" align="center" width="300">  
 
 - **Photoresistor CE5-09**: A photoresistor or light-dependent resistor (LDR) or photocell is a light-controlled variable resistor. The resistance of a photoresistor decreases with increasing incident light intensity; in other words, it exhibits photoconductivity. A photoresistor can be applied in light-sensitive detector circuits, and light- and dark-activated switching circuits.    
-<img src="https://github.com/manuIO/weioImages/blob/master/Photoresistor-CE5-09.jpg" align="center" width="300" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Photoresistor-CE5-09.jpg" width="300"></p>
 
 - **Potentiometer round P160KN-0QC15B10K**: A potentiometer, informally a pot, is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.  
 The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential (voltage); the component is an implementation of the same principle, hence its name.  
 Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment. Potentiometers operated by a mechanism can be used as position transducers, for example, in a joystick. Potentiometers are rarely used to directly control significant power (more than a watt), since the power dissipated in the potentiometer would be comparable to the power in the controlled load.   
-<img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-round-P160KN-0QC15B10K.jpg" align="center" width="300" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-round-P160KN-0QC15B10K.jpg" width="300" ></p>
 
 - **Potentiometer linear PTA2043-2015DPB103**: A linear taper potentiometer (linear describes the electrical characteristic of the device, not the geometry of the resistive element) has a resistive element of constant cross-section, resulting in a device where the resistance between the contact (wiper) and one end terminal is proportional to the distance between them. Linear taper potentiometers are used when the division ratio of the potentiometer must be proportional to the angle of shaft rotation (or slider position), for example, controls used for adjusting the centering of the display on an analog cathode-ray oscilloscope. Precision potentiometers have an accurate relationship between resistance and slider position.  
-<img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-Linear-PTA2043-2015DPB103.jpg" align="center" width="400" >  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Potentiometer-Linear-PTA2043-2015DPB103.jpg" width="400" ></p>
 
 - Vibrations sensor LDTM-028K: s a flexible component comprising a 28 μm thick piezoelectric PVDF polymer film with screen-printed Ag-ink electrodes, laminated to a 0.125 mm polyester
 substrate, and fitted with two crimped contacts.
@@ -25,25 +25,25 @@ As the piezo film is displaced from the mechanical neutral axis, bending creates
 accelerometer or vibration sensor. Adding mass, or altering the free length of the element by
 clamping, can change the resonant frequency and sensitivity of the sensor to suit specific applications. Multi-axis response can be achieved by positioning the mass off center. The LDTM-028K is a vibration sensor where the sensing element comprises a cantilever beam loaded by an additional mass to offer high
 sensitivity at low frequencies.  
-<img src="https://github.com/manuIO/weioImages/blob/master/Vibrations-sensor-LDTM-028K.jpg" align="center" width="400" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Vibrations-sensor-LDTM-028K.jpg" width="400" ></p>
 
 - Infrared proximity sensor GP2Y0A21YK0F: A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.  
 A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. The object being sensed is often referred to as the proximity sensor's target. Different proximity sensor targets demand different sensors. For example, a capacitive or photoelectric sensor might be suitable for a plastic target; an inductive proximity sensor always requires a metal target.  
-<img src="https://github.com/manuIO/weioImages/blob/master/Infrared-proximity-sensor-GP2Y0A21YK0F.jpg" align="center" width="400" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Infrared-proximity-sensor-GP2Y0A21YK0F.jpg" width="400" ></p>
 
 - **Humidity & temperature sensor DHT11**: The DHT11 is a basic, ultra low-cost digital temperature and humidity sensor. It uses a capacitive humidity sensor and a thermistor to measure the surrounding air, and spits out a digital signal on the data pin (no analog input pins needed). Its fairly simple to use, but requires careful timing to grab data. The only real downside of this sensor is you can only get new data from it once every 2 seconds, so when using our library, sensor readings can be up to 2 seconds old.  
-<img src="https://github.com/manuIO/weioImages/blob/master/Humidity-temperature-sensor-DHT11.jpg" align="center" width="400" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Humidity-temperature-sensor-DHT11.jpg" width="400" ></p>
 
 - **Barometric pressure sensor BMP180**: This precision sensor from Bosch is the best low-cost sensing solution for measuring barometric pressure and temperature. Because pressure changes with altitude you can also use it as an altimeter! The sensor is soldered onto a PCB with a 3.3V regulator, I2C level shifter and pull-up resistors on the I2C pins.  
 The BMP180 is the next-generation of sensors from Bosch, and replaces the BMP085. The good news is that it is completely identical to the BMP085 in terms of firmware/software/interfacing - you can use our BMP085 tutorial and any example code/libraries as a drop-in replacement.  
 This board is 5V compliant - a 3.3V regulator and a i2c level shifter circuit is included so you can use this sensor safely with 5V logic and power.  
-<img src="https://github.com/manuIO/weioImages/blob/master/Barometric-pressure-sensor-BMP180.jpg" align="center" width="400" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Barometric-pressure-sensor-BMP180.jpg" width="400" ></p>
 
 - Rotary encoder 24 positions:  
-<img src="https://github.com/manuIO/weioImages/blob/master/rotary-encoder-24-pos.jpg" align="center" width="400" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rotary-encoder-24-pos.jpg" width="400" ></p>
 
 - Hall sensor SS461R:  
-<img src="https://github.com/manuIO/weioImages/blob/master/Hall-sensor-SS461R.jpg" align="center" width="400" >
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Hall-sensor-SS461R.jpg" width="400" ></p>
 
 
 # Actuators
