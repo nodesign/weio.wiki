@@ -56,11 +56,8 @@ Servomotors are not a specific class of motor although the term servomotor is of
 
 - **DC motor**: A DC motor is any of a class of electrical machines that converts direct current electrical power into mechanical power. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. Most types produce rotary motion; a linear motor directly produces force and motion in a straight line.  
 
-- **LEDs (green, yellow, red) 3mm**: A light-emitting diode (LED) is a two-lead semiconductor light source. It is a pn-junction diode, which emits light when activated.[4] When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor.  
+- **LEDs (green, yellow, red) 3mm, LEDs (green, yellow, red, blue) 10mm**: A light-emitting diode (LED) is a two-lead semiconductor light source. It is a pn-junction diode, which emits light when activated.[4] When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/LED3mm.jpg" width="400" ></p>
-
-- **LEDs (green, yellow, red, blue) 10mm**:  
-<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/10mmLED.jpg" width="400" ></p>
 
 - **RGB LED 5mm**:
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rgbLED.jpg" width="400" ></p>
