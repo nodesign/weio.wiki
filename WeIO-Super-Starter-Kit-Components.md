@@ -6,7 +6,7 @@
 - **Push-Button FSM101**: A push-button or switch is a component which controls the open-ness or closed-ness of an electric circuit. They allow control over current flow in a circuit (without having to actually get in there and manually cut or splice the wires). Switches are critical components in any circuit which requires user interaction or control.
 A switch can only exist in one of two states: open or closed. In the off state, a switch looks like an open gap in the circuit. This, in effect, looks like an open circuit, preventing current from flowing.
 In the on state, a switch acts just like a piece of perfectly-conducting wire. A short. This closes the circuit, turning the system “on” and allowing current to flow unimpeded through the rest of the system.   
-<img src="https://github.com/manuIO/weioImages/blob/master/Button-FSM101.jpg" align="center" width="300">  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Button-FSM101.jpg" width="300"></p>
 
 - **Photoresistor CE5-09**: A photoresistor or light-dependent resistor (LDR) or photocell is a light-controlled variable resistor. The resistance of a photoresistor decreases with increasing incident light intensity; in other words, it exhibits photoconductivity. A photoresistor can be applied in light-sensitive detector circuits, and light- and dark-activated switching circuits.    
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Photoresistor-CE5-09.jpg" width="300"></p>
@@ -39,10 +39,13 @@ The BMP180 is the next-generation of sensors from Bosch, and replaces the BMP085
 This board is 5V compliant - a 3.3V regulator and a i2c level shifter circuit is included so you can use this sensor safely with 5V logic and power.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Barometric-pressure-sensor-BMP180.jpg" width="400" ></p>
 
-- Rotary encoder 24 positions:  
+- **Rotary encoder 24 positions**: A rotary encoder, also called a shaft encoder, is an electro-mechanical device that converts the angular position or motion of a shaft or axle to an analog or digital code.  
+There are two main types: absolute and incremental (relative). The output of absolute encoders indicates the current position of the shaft, making them angle transducers. The output of incremental encoders provides information about the motion of the shaft, which is typically further processed elsewhere into information such as speed, distance, and position.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rotary-encoder-24-pos.jpg" width="400" ></p>
 
-- Hall sensor SS461R:  
+- **Hall sensor SS461R**: A Hall effect sensor is a transducer that varies its output voltage in response to a magnetic field. Hall effect sensors are used for proximity switching, positioning, speed detection, and current sensing applications.  
+In its simplest form, the sensor operates as an analog transducer, directly returning a voltage. With a known magnetic field, its distance from the Hall plate can be determined. Using groups of sensors, the relative position of the magnet can be deduced.  
+Frequently, a Hall sensor is combined with circuitry that allows the device to act in a digital (on/off) mode, and may be called a switch in this configuration. Commonly seen in industrial applications such as the pictured pneumatic cylinder, they are also used in consumer equipment; for example some computer printers use them to detect missing paper and open covers. When high reliability is required, they are used in keyboards.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Hall-sensor-SS461R.jpg" width="400" ></p>
 
 
