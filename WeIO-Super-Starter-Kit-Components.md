@@ -1,9 +1,9 @@
 # Sensors
 
-- Tilt sensor RBS 04 02 00:  
+- **Tilt sensor RBS 04 02 00**: A tilt sensor can measure the tilting in often two axes of a reference plane in two axes. In contrast, a full motion would use at least three axes and often additional sensors. One way to measure tilt angle with reference to the earths ground plane, is to use an accelerometer.  
 <img src="https://github.com/manuIO/weioImages/blob/master/tilt-sensor-RBS-04-02-00.jpg" align="center" width="400">
 
-- Button x 2 FSM101:  
+- **Button FSM101**:  
 <img src="https://github.com/manuIO/weioImages/blob/master/Button-FSM101.jpg" align="center" width="400" >
 
 - Photoresistor CE5-09:  
@@ -56,3 +56,6 @@
 - Diode 1N4934 x 10
 - H-bridge motor driver L293D 
 - Magnet
+***
+
+***
