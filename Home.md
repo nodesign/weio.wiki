@@ -13,7 +13,7 @@ Official WeIO project GitHub repo can be found at: https://github.com/nodesign/w
 ## Documentation
 Official documentation can be found at: http://we-io.net/doc/gettingStarted.html
 
-We use qonderfull [Flatdoc](https://github.com/rstacruz/flatdoc) to write all our documentation in [Markdown](https://help.github.com/articles/github-flavored-markdown/)
+We use wonderfull [Flatdoc](https://github.com/rstacruz/flatdoc) to write all our documentation in [Markdown](https://help.github.com/articles/github-flavored-markdown/)
 
 ## IRC
 You can find most of the developers hanging on our IRC channel: https://gitter.im/nodesign/weio
