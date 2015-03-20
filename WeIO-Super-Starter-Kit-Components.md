@@ -70,12 +70,20 @@ Servomotors are not a specific class of motor although the term servomotor is of
 - **Resistors (150, 1k, 10k, 100k, 1M, 10M)**:
 - **Capacitors (100 pico / 100 nano / 1 & 10 & 100 micro F)**:
 - **Breadboard**: 
+
 - **Wirings kit**:
+
 - **Power transistor TIP102**: 
+
 - **Transistor 2N2222AG**:
+
 - **Darlington array ULN2803AN**:
+
 - **Serial to parallel M74HC595**:
-- **Op-Amplifier LM358**:
+
+- **Op-Amplifier LM358**: An operational amplifier (op-amp) is a DC-coupled high-gain electronic voltage amplifier with a differential input and, usually, a single-ended output.[1] In this configuration, an op-amp produces an output potential (relative to circuit ground) that is typically hundreds of thousands of times larger than the potential difference between its input terminals. [Datasheet](http://www.ti.com/lit/ds/symlink/lm158-n.pdf)  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Op-Amplifier-LM358.jpg" width="400" ></p>
+
 - **Diode 1N4934**:
 - **H-bridge motor driver L293D**:
 - **Magnet**:
