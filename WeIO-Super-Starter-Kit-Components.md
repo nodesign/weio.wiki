@@ -87,7 +87,7 @@ Servomotors are not a specific class of motor although the term servomotor is of
 - **Diode 1N4934**: 
 
 - **H-bridge motor driver L293D**: An H bridge is an electronic circuit that enables a voltage to be applied across a load in either direction. These circuits are often used in robotics and other applications to allow DC motors to run forwards and backwards.  
-Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. Datasheet link](http://users.ece.utexas.edu/~valvano/Datasheets/L293d.pdf)  
+Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges.[Datasheet link](http://users.ece.utexas.edu/~valvano/Datasheets/L293d.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/H-bridge-driver-L293D.jpg" width="400" ></p>
 
 - **Magnet**:
