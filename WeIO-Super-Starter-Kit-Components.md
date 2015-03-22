@@ -84,7 +84,8 @@ Servomotors are not a specific class of motor although the term servomotor is of
 - **Op-Amplifier LM358**: An operational amplifier (op-amp) is a DC-coupled high-gain electronic voltage amplifier with a differential input and, usually, a single-ended output.[1] In this configuration, an op-amp produces an output potential (relative to circuit ground) that is typically hundreds of thousands of times larger than the potential difference between its input terminals. [Datasheet](http://www.ti.com/lit/ds/symlink/lm158-n.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Op-Amplifier-LM358.jpg" width="400" ></p>
 
-- **Diode 1N4934**: 
+- **Diode 1N4934**: In electronics, a diode is a two-terminal electronic component with asymmetric conductance; it has low (ideally zero) resistance to current in one direction, and high (ideally infinite) resistance in the other. A semiconductor diode, the most common type today, is a crystalline piece of semiconductor material with a p–n junction connected to two electrical terminals.[5] A vacuum tube diode has two electrodes, a plate (anode) and a heated cathode. 
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Diode-1N4934.jpg" width="400" ></p>
 
 - **H-bridge motor driver L293D**: An H bridge is an electronic circuit that enables a voltage to be applied across a load in either direction. These circuits are often used in robotics and other applications to allow DC motors to run forwards and backwards.  
 Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. [Datasheet link](http://users.ece.utexas.edu/~valvano/Datasheets/L293d.pdf)  
