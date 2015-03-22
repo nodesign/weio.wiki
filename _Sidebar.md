@@ -6,6 +6,7 @@
   - [Login Cookie Expiration](https://github.com/nodesign/weio/wiki/Login-Cookie-Expiration-Problem)
 - Misc
   - [Creating Documentation With Flatdoc](https://github.com/nodesign/weio/wiki/Creating-Documentation-With-Flatdoc)
+  - [MQTT](https://github.com/nodesign/weio/wiki/MQTT)
   - [WeIO Timings](https://github.com/nodesign/weio/wiki/WeIO-timings)
 - Developer Pages
   - [Introduction](https://github.com/nodesign/weio/wiki/Detailed-Intro)
