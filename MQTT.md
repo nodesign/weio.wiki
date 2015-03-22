@@ -73,3 +73,26 @@ Configuring mosquitto-client.
 Configuring mosquitto.
 root@WEIO:~# 
 ```
+
+- Edit `/etc/mosquitto/mosquitto.conf` at line `user`:
+```conf
+# When run as root, drop privileges to this user and its primary
+# group.
+# Leave blank to stay as root, but this is not recommended.
+# If run as a non-root user, this setting has no effect.
+# Note that on Windows this has no effect and so mosquitto should
+# be started by the user you wish it to run as.
+#user mosquitto
+user root
+``` 
+
+- Start `mosquitto` broker:
+```bash
+root@WEIO:~# mosquitto -c /etc/mosquitto/mosquitto.conf 
+1423430188: Warning: Mosquitto should not be run as root/administrator.
+1423430188: mosquitto version 1.3.4 (build date 2014-09-23 08:44:39+0200) starting
+1423430188: Config loaded from /etc/mosquitto/mosquitto.conf.
+1423430188: Opening ipv6 listen socket on port 1883.
+1423430188: Warning: Address family not supported by protocol
+1423430188: Opening ipv4 listen socket on port 1883.
+```
