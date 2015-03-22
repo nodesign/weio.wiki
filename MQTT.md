@@ -54,3 +54,22 @@ def myProcess():
     # manual interface.
     client.loop_forever()
 ```
+
+## MQTT Broker - Mosquitto
+- Install `mosquitto` in OpenWrt:
+```bash
+root@WEIO:~# opkg install mosquitto mosquitto-client
+Installing mosquitto (1.3.4-1) to root...
+Downloading http://downloads.openwrt.org/barrier_breaker/14.07/ar71xx/generic/packages/packages/mosquitto_1.3.4-1_ar71xx.ipk.
+Installing mosquitto-client (1.3.4-1) to root...
+Downloading http://downloads.openwrt.org/barrier_breaker/14.07/ar71xx/generic/packages/packages/mosquitto-client_1.3.4-1_ar71xx.ipk.
+Installing libcares (1.10.0-1) to root...
+Downloading http://downloads.openwrt.org/barrier_breaker/14.07/ar71xx/generic/packages/packages/libcares_1.10.0-1_ar71xx.ipk.
+Installing libmosquitto (1.3.4-1) to root...
+Downloading http://downloads.openwrt.org/barrier_breaker/14.07/ar71xx/generic/packages/packages/libmosquitto_1.3.4-1_ar71xx.ipk.
+Configuring libcares.
+Configuring libmosquitto.
+Configuring mosquitto-client.
+Configuring mosquitto.
+root@WEIO:~# 
+```
