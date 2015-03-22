@@ -1,6 +1,6 @@
 # MQTT Support in WeIO
 
-# MQTT Client - Paho
+## MQTT Client - Paho
 Paho is an Eclipse project that implements MQTT client with various language bindings
 
 Support for Paho in WeIO can be added via `paho-mqtt` Python package (https://pypi.python.org/pypi/paho-mqtt).
