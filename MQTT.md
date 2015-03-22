@@ -86,7 +86,7 @@ root@WEIO:~#
 user root
 ``` 
 
-- Start `mosquitto` broker:
+- Start `mosquitto` broker on WeIO board:
 ```bash
 root@WEIO:~# mosquitto -c /etc/mosquitto/mosquitto.conf 
 1423430188: Warning: Mosquitto should not be run as root/administrator.
@@ -95,4 +95,14 @@ root@WEIO:~# mosquitto -c /etc/mosquitto/mosquitto.conf
 1423430188: Opening ipv6 listen socket on port 1883.
 1423430188: Warning: Address family not supported by protocol
 1423430188: Opening ipv4 listen socket on port 1883.
+```
+
+- On your PC, start SUB:
+```bash
+drasko@Lenin:~$ mosquitto_sub -h weio.local -t "test"
+```
+
+- On your PC, from another terminal (or some other PC), PUB something:
+```bash
+drasko@Lenin:~$ mosquitto_pub -h weio.local -t "test" -m "HELLO!"
 ```
