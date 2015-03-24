@@ -64,7 +64,8 @@ Servomotors are not a specific class of motor although the term servomotor is of
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rgbLED.jpg" width="400" ></p>
 
 - **High power LED strip**:
-- **Buzzer PB305-RO**:
+- **Buzzer PB305-RO**: A buzzer or beeper is an audio signaling device,[1] which may be mechanical, electromechanical, or piezoelectric. Typical uses of buzzers and beepers include alarm devices, timers and confirmation of user input such as a mouse click or keystroke.  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Buzzer-PB305-ROX.jpg" width="400" ></p>
 
 # Components
 - **Resistors (150, 1k, 10k, 100k, 1M, 10M)**:
