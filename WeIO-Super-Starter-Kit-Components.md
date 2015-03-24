@@ -40,7 +40,7 @@ This board is 5V compliant - a 3.3V regulator and a i2c level shifter circuit is
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Barometric-pressure-sensor-BMP180.jpg" width="400" ></p>
 
 - **Rotary encoder 24 positions**: A rotary encoder, also called a shaft encoder, is an electro-mechanical device that converts the angular position or motion of a shaft or axle to an analog or digital code.  
-There are two main types: absolute and incremental (relative). The output of absolute encoders indicates the current position of the shaft, making them angle transducers. The output of incremental encoders provides information about the motion of the shaft, which is typically further processed elsewhere into information such as speed, distance, and position.  
+There are two main types: absolute and incremental (relative). The output of absolute encoders indicates the current position of the shaft, making them angle transducers. The output of incremental encoders provides information about the motion of the shaft, which is typically further processed elsewhere into information such as speed, distance, and position. [Datasheet Link](https://www.sparkfun.com/datasheets/Components/TW-700198.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rotary-encoder-24-pos.jpg" width="400" ></p>
 
 - **Hall sensor SS461R**: A Hall effect sensor is a transducer that varies its output voltage in response to a magnetic field. Hall effect sensors are used for proximity switching, positioning, speed detection, and current sensing applications.  
