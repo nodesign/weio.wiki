@@ -80,7 +80,8 @@ Servomotors are not a specific class of motor although the term servomotor is of
 
 - **Darlington array ULN2803AN**:
 
-- **Serial to parallel M74HC595**:
+- **Serial to parallel M74HC595**: A serial-in/parallel-out shift register is similar to the serial-in/ serial-out shift register in that it shifts data into internal storage elements and shifts data out at the serial-out, data-out, pin. It is different in that it makes all the internal stages available as outputs. Therefore, a serial-in/parallel-out shift register converts data from serial format to parallel format. If four data bits are shifted in by four clock pulses via a single wire at data-in, below, the data becomes available simultaneously on the four Outputs QA to QD after the fourth clock pulse. [Datasheet](http://www.farnell.com/datasheets/1790275.pdf)  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Serial-to-Parallel-M74HC595.jpg" width="400" ></p>
 
 - **Op-Amplifier LM358**: An operational amplifier (op-amp) is a DC-coupled high-gain electronic voltage amplifier with a differential input and, usually, a single-ended output.[1] In this configuration, an op-amp produces an output potential (relative to circuit ground) that is typically hundreds of thousands of times larger than the potential difference between its input terminals. [Datasheet](http://www.ti.com/lit/ds/symlink/lm158-n.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Op-Amplifier-LM358.jpg" width="400" ></p>
