@@ -63,14 +63,19 @@ Servomotors are not a specific class of motor although the term servomotor is of
 - **RGB LED 5mm**: A light-emitting diode (LED) is a two-lead semiconductor light source. It is a pn-junction diode, which emits light when activated. When a suitable voltage is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rgbLED.jpg" width="400" ></p>
 
-- **High power LED strip**:
+- **High power LED strip**: An LED strip consists of a self-adhesive tape and substrate on to which LEDs are placed at regular intervals. Once installed and power applied, the whole length of the strip is illuminated producing a forward light.  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/High-power-LED-strip.jpg" width="400" ></p>
+
 - **Buzzer PB305-RO**: A buzzer or beeper is an audio signaling device,[1] which may be mechanical, electromechanical, or piezoelectric. Typical uses of buzzers and beepers include alarm devices, timers and confirmation of user input such as a mouse click or keystroke.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Buzzer-PB305-ROX.jpg" width="400" ></p>
 
 # Components
 - **Resistors (150, 1k, 10k, 100k, 1M, 10M)**:
+
 - **Capacitors (100 pico / 100 nano / 1 & 10 & 100 micro F)**:
-- **Breadboard**: 
+
+- **Breadboard**: A breadboard (or protoboard) is a construction base for prototyping of electronics. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also extremely popular with students and in technological education.  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Breadboard.jpg" width="400" ></p>
 
 - **Wirings kit**:
 
