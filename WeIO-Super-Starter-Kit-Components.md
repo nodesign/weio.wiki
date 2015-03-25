@@ -77,8 +77,8 @@ Servomotors are not a specific class of motor although the term servomotor is of
 - **Breadboard**: A breadboard (or protoboard) is a construction base for prototyping of electronics. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also extremely popular with students and in technological education.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Breadboard.jpg" width="400" ></p>
 
-- **Wirings kit**:
-
+- **Wirings kit**:  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Wiring-Kit.jpg" width="400" ></p>
 - **Power transistor TIP102**: 
 
 - **Transistor 2N2222AG**:
