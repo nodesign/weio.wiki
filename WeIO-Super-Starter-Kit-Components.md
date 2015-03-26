@@ -53,6 +53,7 @@ Frequently, a Hall sensor is combined with circuitry that allows the device to a
 
 - **Servo motor**: A servomotor is a rotary actuator that allows for precise control of angular position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.  
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Servo-Motor.jpg" width="400" ></p>
 
 - **DC motor**: A DC motor is any of a class of electrical machines that converts direct current electrical power into mechanical power. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. Most types produce rotary motion; a linear motor directly produces force and motion in a straight line.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/DCmotor.jpg" width="400" ></p>
