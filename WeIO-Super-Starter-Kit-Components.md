@@ -79,7 +79,8 @@ Servomotors are not a specific class of motor although the term servomotor is of
 
 - **Wirings kit**:  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Wiring-Kit.jpg" width="400" ></p>
-- **Power transistor TIP102**: 
+- **Power transistor TIP102**: Power transistors are devices that have controlled turn on and turn off characteristics. These devices are used a switching devices and are operated in the saturation region resulting in low on state voltage drop. They are turned on when a current signal is given to base or control terminal. The transistor remains on so long as the control signal is present. [Datasheet](http://www.farnell.com/datasheets/1837728.pdf)  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Power-transistor-TIP102.jpg" width="400" ></p>
 
 - **Transistor 2N2222AG**:
 
