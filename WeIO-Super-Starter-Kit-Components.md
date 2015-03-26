@@ -75,7 +75,7 @@ They are passive components, meaning they only consume power (and can’t genera
 
 - **Capacitors (100 pico / 100 nano / 1 & 10 & 100 micro F)**: Capacitors are components that have ability to store energy. They're like a fully charged electric battery. Common applications include local energy storage, voltage spike suppression, and complex signal filtering. [Documentation](https://learn.sparkfun.com/tutorials/capacitors)  
 
-- **Breadboard**: A breadboard (or protoboard) is a construction base for prototyping of electronics. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also extremely popular with students and in technological education.  
+- **Breadboard**: A breadboard (or protoboard) is a construction base for prototyping of electronics. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also extremely popular with students and in technological education. [Datasheet](http://www.farnell.com/datasheets/1751665.pdf) 
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Breadboard.jpg" width="400" ></p>
 
 - **Wirings kit**:  
