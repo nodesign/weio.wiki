@@ -79,7 +79,7 @@ They are passive components, meaning they only consume power (and can’t genera
 - **Breadboard**: A breadboard (or protoboard) is a construction base for prototyping of electronics. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also extremely popular with students and in technological education. [Datasheet](http://www.farnell.com/datasheets/1751665.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Breadboard.jpg" width="400" ></p>
 
-- **Wirings kit**:  
+- **Wirings kit**: Male to Male Solderless Flexible Breadboard Jumper Cable Wires.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Wiring-Kit.jpg" width="400" ></p>
 - **Power transistor TIP102**: Power transistors are devices that have controlled turn on and turn off characteristics. These devices are used a switching devices and are operated in the saturation region resulting in low on state voltage drop. They are turned on when a current signal is given to base or control terminal. The transistor remains on so long as the control signal is present. [Datasheet](http://www.farnell.com/datasheets/1837728.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Power-transistor-TIP102.jpg" width="400" ></p>
