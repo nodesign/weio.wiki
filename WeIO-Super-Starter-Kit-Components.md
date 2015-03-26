@@ -72,9 +72,11 @@ Servomotors are not a specific class of motor although the term servomotor is of
 
 # Components
 - **Resistors (150, 1k, 10k, 100k, 1M, 10M)**: Resistors are electronic components which have a specific, never-changing electrical resistance. The resistor’s resistance limits the flow of electrons through a circuit.   
-They are passive components, meaning they only consume power (and can’t generate it). Resistors are usually added to circuits where they complement active components like op-amps, microcontrollers, and other integrated circuits. Commonly resistors are used to limit current, divide voltages, and pull-up I/O lines.[Documentation](https://learn.sparkfun.com/tutorials/resistors)  
+They are passive components, meaning they only consume power (and can’t generate it). Resistors are usually added to circuits where they complement active components like op-amps, microcontrollers, and other integrated circuits. Commonly resistors are used to limit current, divide voltages, and pull-up I/O lines. [Doc](https://learn.sparkfun.com/tutorials/resistors)  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Resistors.jpg" width="400" ></p>
 
-- **Capacitors (100 pico / 100 nano / 1 & 10 & 100 micro F)**: Capacitors are components that have ability to store energy. They're like a fully charged electric battery. Common applications include local energy storage, voltage spike suppression, and complex signal filtering. [Documentation](https://learn.sparkfun.com/tutorials/capacitors)  
+- **Capacitors (100 pico / 100 nano / 1 & 10 & 100 micro F)**: Capacitors are components that have ability to store energy. They're like a fully charged electric battery. Common applications include local energy storage, voltage spike suppression, and complex signal filtering. [Doc](https://learn.sparkfun.com/tutorials/capacitors)  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Capacitors.jpg" width="400" ></p>
 
 - **Breadboard**: A breadboard (or protoboard) is a construction base for prototyping of electronics. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also extremely popular with students and in technological education. [Datasheet](http://www.farnell.com/datasheets/1751665.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Breadboard.jpg" width="400" ></p>
@@ -104,4 +106,5 @@ Bipolar transistors are so named because their operation involves both electrons
 Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. [Datasheet link](http://users.ece.utexas.edu/~valvano/Datasheets/L293d.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/H-bridge-driver-L293D.jpg" width="400" ></p>
 
-- **Magnet**:
+- **Magnet**: A magnet is a material or object that produces a magnetic field. This magnetic field is invisible but is responsible for the most notable property of a magnet: a force that pulls on other ferromagnetic materials, such as iron, and attracts or repels other magnets.  
+<p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Magnet.jpg" width="400" ></p>
