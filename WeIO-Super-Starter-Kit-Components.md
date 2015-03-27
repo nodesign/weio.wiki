@@ -42,8 +42,7 @@ There are two main types: absolute and incremental (relative). The output of abs
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/rotary-encoder-24-pos.jpg" width="400" ></p>
 
 - **Hall sensor SS461R**: A Hall effect sensor is a transducer that varies its output voltage in response to a magnetic field. Hall effect sensors are used for proximity switching, positioning, speed detection, and current sensing applications.  
-In its simplest form, the sensor operates as an analog transducer, directly returning a voltage. With a known magnetic field, its distance from the Hall plate can be determined. Using groups of sensors, the relative position of the magnet can be deduced.  
-Frequently, a Hall sensor is combined with circuitry that allows the device to act in a digital (on/off) mode, and may be called a switch in this configuration. Commonly seen in industrial applications such as the pictured pneumatic cylinder, they are also used in consumer equipment; for example some computer printers use them to detect missing paper and open covers. When high reliability is required, they are used in keyboards.  
+In its simplest form, the sensor operates as an analog transducer, directly returning a voltage. With a known magnetic field, its distance from the Hall plate can be determined. Using groups of sensors, the relative position of the magnet can be deduced. Frequently, a Hall sensor is combined with circuitry that allows the device to act in a digital (on/off) mode, and may be called a switch in this configuration.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Hall-sensor-SS461R.jpg" width="400" ></p>
 
 
