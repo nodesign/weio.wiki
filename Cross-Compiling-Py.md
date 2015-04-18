@@ -58,7 +58,7 @@ root@WEIO:/#
 ## Setup for Ubuntu
 In order to cross-compile a package on Ubuntu, several packages must be installed
 ```
-sudo apt-get installe build-essential
+sudo apt-get install build-essential
 sudo apt-get install python-setuptools
 sudo easy_install distribute
 sudo easy_install distutilscross
