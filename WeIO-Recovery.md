@@ -17,6 +17,7 @@ Procedure is following:
 - Plug SD card / USBkey to WeIO
 - Press and hold `SOFT RESET` button on WeIO
 - Plug power to WeIO **while keeping the `SOFT RESET` button pressed**
+- After a few seconds release the `SOFT RESET BUTTON`
 - You will see STA led blink 3 times
 - After this you can release the button and wait until update process is finished
 - You will see new Linux booting and blinking the LEDs
