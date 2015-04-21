@@ -13,6 +13,7 @@
   - Hardware
     - [Architecture](https://github.com/nodesign/weio/wiki/HW-Architecture)
     - [Features](https://github.com/nodesign/weio/wiki/HW-Features)
+    - [Build the firmware](https://github.com/nodesign/weio/wiki/Build-the-firmware)
     - TODO
   - Software
     - [Architecture](https://github.com/nodesign/weio/wiki/SW-Architecture)
