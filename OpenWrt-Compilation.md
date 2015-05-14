@@ -1,5 +1,13 @@
 # OpenWrt for WeIO - Compilation Instructions
 
+- Installing dependencies
+First You need to install tools that are needed for correct compilation. For example on Ubuntu Linux you will install these packages
+```bash
+sudo apt-get update
+sudo apt-get install git-core build-essential libssl-dev libncurses5-dev unzip gawk libxml-parser-perl
+```
+
+
 - Clone the OpenWrt repo and switch to branch 'weio'
 ```bash
 git clone https://github.com/nodesign/openwrt
