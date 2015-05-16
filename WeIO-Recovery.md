@@ -11,7 +11,7 @@ This mechanism takes WeIO FW in binary form from external storage and replaces (
   **N.B. Back up all your projects before executing WeIO Recovery**
 
 Procedure is following:
-- Get `weio_recovery.bin` from latest release (for example here: https://github.com/nodesign/weio/releases/tag/v1.0)
+- Get `weio_recovery.bin` from latest release (for example here: https://github.com/nodesign/weio/releases/)
 - Put this binary on SD card or USB key
 - Unplug power from WeIO
 - Plug SD card / USBkey to WeIO
