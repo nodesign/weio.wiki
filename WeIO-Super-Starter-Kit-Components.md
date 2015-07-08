@@ -44,7 +44,7 @@ In its simplest form, the sensor operates as an analog transducer, directly retu
 
 # Actuators
 
-- **Servo motor**: A servomotor is a rotary actuator that allows for precise control of angular position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.  
+- **Servo motor**: A servomotor is a rotary actuator that allows for precise control of angular position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.  
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Servo-Motor.jpg" width="400" ></p>
 
@@ -60,7 +60,7 @@ Servomotors are not a specific class of motor although the term servomotor is of
 - **High power LED strip**: An LED strip consists of a self-adhesive tape and substrate on to which LEDs are placed at regular intervals. Once installed and power applied, the whole length of the strip is illuminated producing a forward light.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/High-power-LED-strip.jpg" width="400" ></p>
 
-- **Buzzer PB305-RO**: A buzzer or beeper is an audio signaling device,[1] which may be mechanical, electromechanical, or piezoelectric. Typical uses of buzzers and beepers include alarm devices, timers and confirmation of user input such as a mouse click or keystroke.  
+- **Buzzer PB305-RO**: A buzzer or beeper is an audio signaling device, which may be mechanical, electromechanical, or piezoelectric. Typical uses of buzzers and beepers include alarm devices, timers and confirmation of user input such as a mouse click or keystroke.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Buzzer-PB305-ROX.jpg" width="400" ></p>
 
 # Components
@@ -89,7 +89,7 @@ Bipolar transistors are so named because their operation involves both electrons
 - **Serial to parallel M74HC595**: A serial-in/parallel-out shift register is similar to the serial-in/ serial-out shift register in that it shifts data into internal storage elements and shifts data out at the serial-out, data-out, pin. It is different in that it makes all the internal stages available as outputs. Therefore, a serial-in/parallel-out shift register converts data from serial format to parallel format. If four data bits are shifted in by four clock pulses via a single wire at data-in, below, the data becomes available simultaneously on the four Outputs QA to QD after the fourth clock pulse. [Datasheet](http://www.farnell.com/datasheets/1790275.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Serial-to-Parallel-M74HC59581.jpg" width="400" ></p>
 
-- **Op-Amplifier LM358**: An operational amplifier (op-amp) is a DC-coupled high-gain electronic voltage amplifier with a differential input and, usually, a single-ended output.[1] In this configuration, an op-amp produces an output potential (relative to circuit ground) that is typically hundreds of thousands of times larger than the potential difference between its input terminals. [Datasheet](http://www.ti.com/lit/ds/symlink/lm158-n.pdf)  
+- **Op-Amplifier LM358**: An operational amplifier (op-amp) is a DC-coupled high-gain electronic voltage amplifier with a differential input and, usually, a single-ended output. In this configuration, an op-amp produces an output potential (relative to circuit ground) that is typically hundreds of thousands of times larger than the potential difference between its input terminals. [Datasheet](http://www.ti.com/lit/ds/symlink/lm158-n.pdf)  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Op-Amplifier-LM358.jpg" width="400" ></p>
 
 - **Diode 1N4934**: In electronics, a diode is a two-terminal electronic component with asymmetric conductance; it has low (ideally zero) resistance to current in one direction, and high (ideally infinite) resistance in the other. A semiconductor diode, the most common type today, is a crystalline piece of semiconductor material with a p–n junction connected to two electrical terminals. A vacuum tube diode has two electrodes, a plate (anode) and a heated cathode. 
