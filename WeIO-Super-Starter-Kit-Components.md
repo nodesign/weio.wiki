@@ -44,7 +44,7 @@ In its simplest form, the sensor operates as an analog transducer, directly retu
 
 # Actuators
 
-- **Servo motor**: A servomotor is a rotary actuator that allows for precise control of angular position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.  
+- **Servo motor FS90R**: A servomotor is a rotary actuator that allows for precise control of angular position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.  
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.  
 <p align="center"><img src="https://github.com/manuIO/weioImages/blob/master/Servo-Motor.jpg" width="400" ></p>
 
