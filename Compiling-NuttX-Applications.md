@@ -155,6 +155,7 @@ nsh>
      nsh>                                                                                                       
           nsh>                                                                                          
 nsh> 
+nsh>
 nsh> 
 nsh> ls
 /:
@@ -167,4 +168,3 @@ nsh> ls dev
  ttyS0
 nsh>
 ```
-
