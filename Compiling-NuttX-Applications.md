@@ -169,3 +169,9 @@ nsh> ls dev
  ttyS0
 nsh>
 ```
+
+## Further Reading
+
+- [NuttX, Getting Started](http://www.zilogic.com/blog/tutorial-nuttx.html)
+- [Building NuttX](http://www.zilogic.com/blog/building-nuttx.html)
+- [Writing NuttX Applications](http://www.zilogic.com/blog/tutorial-nuttx-hello.html)
