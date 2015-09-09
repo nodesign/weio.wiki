@@ -32,12 +32,18 @@ git clone https://bitbucket.org/nuttx/apps.git
 ```
 
 ## Configuring the build
+
+Start by reading README here: https://bitbucket.org/patacongo/nuttx
+
 ### Install `kconfig-frontends`
 Get them here: http://ymorin.is-a-geek.org/projects/kconfig-frontends
 
 Should be straightforvard `./configure, make, make install` procedure, in case of problems consult documentation here: https://bitbucket.org/patacongo/nuttx
 
 ### `configure.sh` script
+
+This one is used before the build to do the pre-defined board defconfig. You can see the list of existing board configs in `nuttx/configs` dir, or here: https://bitbucket.org/nuttx/boards/src
+
 ```
 cd tools
 ./configure.sh stm32f3discovery/nsh
