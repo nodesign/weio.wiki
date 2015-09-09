@@ -128,3 +128,13 @@ Info : Previous state query failed, trying to reconnect
 Error: jtag status contains invalid mode value - communication failure
 ```
 hold the `RESET` button (black one) while flashing.
+
+### Minicom
+```
+minicom -D /dev/ttyACM0
+```
+
+Because of CR/LF problem like this: http://stackoverflow.com/questions/7812142/how-to-toggle-cr-lf-in-gnu-screen, use `minicom` option `CTRL+A CTRL+Z`:
+```
+Add Carriage Ret...U
+```
