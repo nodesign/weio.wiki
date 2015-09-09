@@ -1,20 +1,22 @@
 ## Getting the code
 
 ### Prepare dir
-Create one dir to hold NuttX RTOS kernel and apps:
+Create one dir to hold NuttX RTOS kernel (called `nuttx` by convention) and apps (called `apps`):
 
 ```
-mkdir nuttx
-cd nuttx
+mkdir nuttx-top
+cd nuttx-top
 ```
 
 In the end you will have a structure like this:
 ```
+  nuttx-top
       |
  +----+----+
  |         |
 nuttx/     apps/
 ```
+
 ### NuttX RTOS
 ```
 git clone https://bitbucket.org/patacongo/nuttx.git nuttx
