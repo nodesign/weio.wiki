@@ -49,11 +49,13 @@ make menuconfig
 - Under `Build Setup`, select `Linux` as a `Build Host Platform`
 
 ## Build
+
+### Make
 ```
 make -j 16
 ```
 
-## Build products
+### Build products
 ```
 drasko@Lenin:~/nuttx/nuttx$ ls | grep nuttx
 nuttx
