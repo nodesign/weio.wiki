@@ -1,5 +1,3 @@
-# Compiling Nutx Applications
-
 ## Getting the code
 
 ### Prepare dir
