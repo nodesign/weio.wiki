@@ -66,4 +66,50 @@ nuttx: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), statically linked
 drasko@Lenin:~/nuttx/nuttx$ 
 ```
 
+## Flash
+```
+openocd -f ~/openocd/tcl/board/stm32f3discovery.cfg
+```
 
+The in another terminal:
+```
+drasko@Lenin:~$ telnet localhost 4444
+Trying ::1...
+Trying 127.0.0.1...
+Connected to localhost.
+Escape character is '^]'.
+Open On-Chip Debugger
+> halt
+> flash write_image erase /home/drasko/nuttx/nuttx/nuttx
+auto erase enabled
+target state: halted
+target halted due to breakpoint, current mode: Thread 
+xPSR: 0x61000000 pc: 0x2000003a msp: 0x20000e98
+wrote 57344 bytes from file /home/drasko/nuttx/nuttx/nuttx in 2.567482s (21.811 KiB/s)
+> 
+```
+
+or with `gdb`:
+
+```
+drasko@Lenin:~/nuttx/nuttx$ arm-none-eabi-gdb
+GNU gdb (GNU Tools for ARM Embedded Processors) 7.6.0.20140731-cvs
+Copyright (C) 2013 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"
+and "show warranty" for details.
+This GDB was configured as "--host=i686-linux-gnu --target=arm-none-eabi".
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+(gdb) target remote localhost:3333
+Remote debugging using localhost:3333
+0x00000000 in ?? ()
+(gdb) load ./nuttx
+Loading section .text, size 0xdeed lma 0x8000000
+Loading section .ARM.exidx, size 0x8 lma 0x800def0
+Loading section .data, size 0x5c lma 0x800def8
+Start address 0x8000430, load size 57169
+Transfer rate: 21 KB/sec, 9528 bytes/write.
+(gdb) 
+```
