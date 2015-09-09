@@ -113,3 +113,18 @@ Start address 0x8000430, load size 57169
 Transfer rate: 21 KB/sec, 9528 bytes/write.
 (gdb) 
 ```
+
+#### Specific for STM32F3 Discovery
+
+If seeing errors like this with OpenOcd:
+```
+Info : stm32f3x.cpu: hardware has 6 breakpoints, 4 watchpoints
+Error: jtag status contains invalid mode value - communication failure
+Polling target stm32f3x.cpu failed, GDB will be halted. Polling again in 100ms
+Info : Previous state query failed, trying to reconnect
+Error: jtag status contains invalid mode value - communication failure
+Polling target stm32f3x.cpu failed, GDB will be halted. Polling again in 300ms
+Info : Previous state query failed, trying to reconnect
+Error: jtag status contains invalid mode value - communication failure
+```
+hold the `RESET` button (black one) while flashing.
