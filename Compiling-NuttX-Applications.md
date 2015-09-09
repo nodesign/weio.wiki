@@ -179,7 +179,9 @@ nsh>
 ```
 
 ## Further Reading
+- [Writing NuttX Applications](http://www.zilogic.com/blog/tutorial-nuttx-hello.html)
 
+## Additional Info
 - [NuttX, Getting Started](http://www.zilogic.com/blog/tutorial-nuttx.html)
 - [Building NuttX](http://www.zilogic.com/blog/building-nuttx.html)
-- [Writing NuttX Applications](http://www.zilogic.com/blog/tutorial-nuttx-hello.html)
+- [Alan C. Assis' Blog](https://acassis.wordpress.com/)
