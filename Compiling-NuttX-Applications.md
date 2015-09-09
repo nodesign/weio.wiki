@@ -47,6 +47,7 @@ make menuconfig
 ```
 
 - Under `Build Setup`, select `Linux` as a `Build Host Platform`
+- [For STM32F3 Discovery] Under `Application Configuration -> NSH Library -> Console Configuration" select `Use a USB serial console` to use `USB USER` connector (one by the edge of the board) for console.
 
 ## Build
 
