@@ -8,6 +8,7 @@
   - [Creating Documentation With Flatdoc](https://github.com/nodesign/weio/wiki/Creating-Documentation-With-Flatdoc)
   - [MQTT](https://github.com/nodesign/weio/wiki/MQTT)
   - [WeIO Timings](https://github.com/nodesign/weio/wiki/WeIO-timings)
+  - [NuttX Compilation](https://github.com/nodesign/weio/wiki/Compiling-NuttX-Applications)
 - Developer Pages
   - [Introduction](https://github.com/nodesign/weio/wiki/Detailed-Intro)
   - Hardware
