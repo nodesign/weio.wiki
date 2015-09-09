@@ -8,7 +8,7 @@ mkdir nuttx-top
 cd nuttx-top
 ```
 
-In the end you will have a structure like this:
+In the end (when you `git clone`, as explained in chapters below), you will have a structure like this:
 ```
   nuttx-top
       |
