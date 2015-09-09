@@ -138,3 +138,33 @@ Because of CR/LF problem like this: http://stackoverflow.com/questions/7812142/h
 ```
 Add Carriage Ret...U
 ```
+
+Example before and after setup:
+
+```
+Welcome to minicom 2.7                                                                                          
+                                                                                                                
+OPTIONS: I18n                                                                                                   
+Compiled on Jan  1 2014, 09:30:18.                                                                              
+Port /dev/ttyACM0, 22:59:36                                                                                     
+                                                                                                                
+Press CTRL-A Z for help on special keys                                                                         
+                                                                                                                
+                                                                                                                
+nsh>                                                                                                            
+     nsh>                                                                                                       
+          nsh>                                                                                          
+nsh> 
+nsh> 
+nsh> ls
+/:
+ dev/
+nsh> ls dev
+/dev:
+ console
+ null
+ ttyACM0
+ ttyS0
+nsh>
+```
+
