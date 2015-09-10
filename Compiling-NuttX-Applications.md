@@ -185,3 +185,51 @@ nsh>
 - [NuttX, Getting Started](http://www.zilogic.com/blog/tutorial-nuttx.html)
 - [Building NuttX](http://www.zilogic.com/blog/building-nuttx.html)
 - [Alan C. Assis' Blog](https://acassis.wordpress.com/)
+
+## Compiling for native Linux target
+```
+drasko@Lenin:~/nuttx/nuttx/tools$ ./configure.sh sim/nsh
+```
+
+Executing:
+```
+drasko@Lenin:~/nuttx/nuttx$ ./nuttx
+
+NuttShell (NSH)
+nsh> help
+help usage:  help [-v] [<cmd>]
+
+  [           df          kill        mh          rmdir       unset       
+  ?           echo        losetup     mount       set         usleep      
+  break       exec        ls          mv          sh          xd          
+  cat         exit        mb          mw          sleep       
+  cd          false       mkdir       poweroff    test        
+  cp          free        mkfatfs     ps          true        
+  cmp         help        mkfifo      pwd         uname       
+  dd          hexdump     mkrd        rm          umount      
+
+Builtin Apps:
+  hello
+nsh> hello
+nsh: hello: command not found
+nsh> ls
+/:
+ dev/
+ etc/
+ tmp/
+nsh> mount -t binfs /bin
+nsh> ls
+/:
+ bin/
+ dev/
+ etc/
+ tmp/
+nsh> ls bin
+/bin:
+ hello
+nsh> hello
+Hello, World!!
+nsh> 
+```
+
+More info: http://www.nuttx.org/doku.php?id=wiki:nshhowtos:nshapplications
