@@ -207,6 +207,7 @@ Conversation from IRC channel #nuttx
 <patacongo_> echo $PATH
 ```
 
+Example of usage:
 
 ```
 drasko@Lenin:~/nuttx/nuttx$ ./nuttx
@@ -262,6 +263,8 @@ Conversation from IRC channel #nuttx
 <patacongo_> that will get you out with a memory fault (assuming that address 0 is not readable)
 <patacongo_> Otherwise, use some other garbage address
 ```
+
+In practice:
 
 ```
 nsh> mw 0
