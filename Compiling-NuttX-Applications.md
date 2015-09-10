@@ -194,7 +194,11 @@ drasko@Lenin:~/nuttx/nuttx/tools$ ./configure.sh sim/nsh
 ## Using nsh
 
 ### Executing apps
+
 ```
+Conversation from IRC channel #nuttx
+====================================
+
 <drasko> nsh> hello
 <drasko> nsh: hello: command not found
 <patacongo_> try mount -t binfs /bin
@@ -202,6 +206,7 @@ drasko@Lenin:~/nuttx/nuttx/tools$ ./configure.sh sim/nsh
 <patacongo_> ls /bin
 <patacongo_> echo $PATH
 ```
+
 
 ```
 drasko@Lenin:~/nuttx/nuttx$ ./nuttx
@@ -246,15 +251,18 @@ nsh>
 More info: http://www.nuttx.org/doku.php?id=wiki:nshhowtos:nshapplications
 
 ### Exiting
+
 ```
+Conversation from IRC channel #nuttx
+====================================
+
 <drasko> How do you exit simulator?
-<patacongo_> Control C does not work with the simulator because the
-terminal is in raw mode.
+<patacongo_> Control C does not work with the simulator because the terminal is in raw mode.
 <patacongo_> I usually just do nsh> mw 0
-<patacongo_> that will get you out with a memory fault (assuming that
-address 0 is not readable)
+<patacongo_> that will get you out with a memory fault (assuming that address 0 is not readable)
 <patacongo_> Otherwise, use some other garbage address
 ```
+
 ```
 nsh> mw 0
 Segmentation fault
