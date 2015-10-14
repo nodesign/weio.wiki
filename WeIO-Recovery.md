@@ -19,7 +19,7 @@ Procedure is following:
 - Plug power to WeIO **while keeping the `SOFT RESET` button pressed**
 - After a few seconds release the `SOFT RESET BUTTON`
 - You will see STA led blink 3 times
-- After this you can release the button and wait until update process is finished
+- Wait until update process is finished (bootloader will pick new FW and write it into the flash)
 - You will see new Linux booting and blinking the LEDs
 - When only AP led is lit - boot is finished and WeIO is up
 
