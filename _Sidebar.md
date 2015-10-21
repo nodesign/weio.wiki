@@ -7,6 +7,7 @@
   - [Login Cookie Expiration](https://github.com/nodesign/weio/wiki/Login-Cookie-Expiration-Problem)
 - Misc
   - [Creating Documentation With Flatdoc](https://github.com/nodesign/weio/wiki/Creating-Documentation-With-Flatdoc)
+  - [Updater](https://github.com/nodesign/weio/wiki/Updater)
   - [MQTT](https://github.com/nodesign/weio/wiki/MQTT)
   - [WeIO Timings](https://github.com/nodesign/weio/wiki/WeIO-timings)
   - [NuttX Compilation](https://github.com/nodesign/weio/wiki/Compiling-NuttX-Applications)
