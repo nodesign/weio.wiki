@@ -11,6 +11,10 @@ Then it applys `sysupgrade` with preserving the needed system state (user instal
 
 2. In a handler for this RPC, main user program calls Updater from a provided client library
 
+> from a provided client library
+
+**Note by ks156** : What do you mean ? I'm not sure to understand correctly
+
 3. Updater can be called with different parameters:
    - "Use custom update recipe?":
       - if NOT - use default one (sysupgrade image download, MD5 check, execute sysupgrade)
