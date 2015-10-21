@@ -2,8 +2,7 @@
 Updater is a piece of software that connects to a device management and provisioning server
 and downloads new FW version (and optionally upgrade instructions) from a predefined or given URL.
 
-Then it applys `sysupgrade` with preserving the needed system state(user installed packages, modified files, etc)
- - as explained here: http://wiki.openwrt.org/doc/howto/generic.sysupgrade
+Then it applys `sysupgrade` with preserving the needed system state (user installed packages, modified files, etc) - as explained here: http://wiki.openwrt.org/doc/howto/generic.sysupgrade
 
 
 ## Method of Functioning
