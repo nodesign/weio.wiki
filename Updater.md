@@ -82,7 +82,7 @@ This "custom updater procedure (or recipe)" is basically an executable,
 and can be any executable type - Bash script, Python script, C program, etc...
 
 In order to execute this custom operation, Updater must download it first,
-and we must provide it URL where to download it from.
+and we must provide it URL where to download it from (for WeIO this URL is contained in update.json metadata).
 
 So, since this is a piece of binary code, Updater treats it like any other binary image:
 - Goes to URL and fetches custom_update_recipe binary
