@@ -2,36 +2,57 @@
 Updater is a piece of software that connects to a device management and provisioning server
 and downloads new FW version (and optionally upgrade instructions) from a predefined or given URL.
 
-Then it applys `sysupgrade` with preserving the needed system state (user installed packages, modified files, etc) - as explained here: http://wiki.openwrt.org/doc/howto/generic.sysupgrade
+Then it applies `sysupgrade` with preserving the needed system state (user installed packages, modified files, etc) - as explained here: http://wiki.openwrt.org/doc/howto/generic.sysupgrade
 
+To be more flexible this whole procedure is divided in two parts:
+- Updater downloads update recipe from a distant server
+- Updater checks MD5 integrity of this recipe
+- Updater starts update recipe which finishes the update procedure
 
-## Method of Functioning
+Update recipe is a script that does all the custom update. Benefits of having most of the update process in separate remote script is that this script can evolve and be changed and customized (as opposed to a lightweight Updater that is on the board somewhere deployed in the field).
+
+## Method of operation
 
 1. Main user program receives a RPC (either over MQTT or WS) to initiate FW update
 
-2. In a handler for this RPC, main user program calls Updater from a provided client library
+2. In a handler for this RPC, main user program calls Updater (from a provided on-board client library, in this case weioLib)
 
-> from a provided client library
+3. Updater checks `config.weio` for 2 things:
+ - Current version number
+ - URL of the update JSON metadata, which is similar to this:
+ ```json
+ [
+    {
+        "assets": [
+            {
+                "browser_download_url": "http://we-io.net/downloads/v1.1/weio.tar.gz", 
+                "name": "weio.tar.gz", 
+                "size": 3762
+            }, 
+            {
+                "browser_download_url": "http://we-io.net/downloads/v1.1/weio_recovery.bin", 
+                "name": "weio_recovery.bin", 
+                "size": 13434884
+            }
+        ], 
+        "body": ": WeIO is much more stable and a lot of new drivers has been added", 
+        "name": "Attention. After downloading new version and starting install procedure please wait until 2 green LEDs stop to blink", 
+        "tag_name": "v1.1" 
+    }
+ ]
+ ```
+4. Updater downloads update.json metadata:
+ - it reads from it LATEST release number and
+ - if this number is bigger than current release, Updater looks in the update.json metadata to see URL of the update recipe to use and downloads it
 
-**Note by ks156** : What do you mean ? I'm not sure to understand correctly
-
-3. Updater can be called with different parameters:
-   - "Use custom update recipe?":
-      - if NOT - use default one (sysupgrade image download, MD5 check, execute sysupgrade)
-	  - if YES - prompt user to provide recipe URL, then download new recipe and execute it
-   - "Use latest official release?":
-      - if YES - go to the predefined URL to fetch the sysupgrade image
-	  - if NO - prompt user to provide sysupgrade image URL, then apply selected recipe (custom or default)
-
-Updater parameters demand special attention and will be described in more details
+6. Updater starts recipe as a separate process (subprocess) and this recipe script finishes the update procedure:
+- downloads sysupgrade image from internally hard-coded location (in the recipe)
+- checks MD5 integrity
+- creates backups if needed
+- starts sysupgrade with correct parameters
 
 
-### Updater function parameters
-A noted in the chapter before, Updater function can be called with 2 parameters:
-1. Use custom update recipe?
-2. Use latest official release?
-
-#### Parameter 1 - Custom updater recipe
+#### Custom updater recipe in details
 
 In most cases system upgrade is done in the following steps:
 
@@ -68,12 +89,9 @@ So, since this is a piece of binary code, Updater treats it like any other binar
 - Verifies integrity with MD5 SUM
 - Executes custom_update_recipe binary (for example by forking it in a separate shel process)
 
-TBD - do we give back control to Updater - i.e. is custom_update_recipe used only for pre-image-fetch and pre-sysupgrade routines,
-of we just relinquish the control to custom_update_recipe which finishes a job and reboots.
 
-**Note by ks156** : I think that custom_update_recipe must handle the complete process until reboot (reboot included). It would allow to make update even if a major bug or everything else that (could) break the default procedure is detected.
 
-#### Parameter 2 - URL of the sysimage
+#### URL of the sysimage
 
 We can say that there is one default location of sysupgrade image - URL on soe pre-defined server which will hold the LATEST version of sysimage.
 
@@ -84,4 +102,4 @@ However, since sysimage location can change - for example if:
 
 By default Updater will look for image in a pre-defined URL.
 
-If custom URL is demanded, Updater will fetch the sysimage from this URL, and continue standard procedure (MD5, system files preservation, sysupgrade).
+If custom URL is demanded, Updater will fetch the sysimage from this URL, and continue standard procedure (MD5, system files preservation, sysupgrade) never returning to Updater (moreover, it might decide to kill WeIO app in the beginning in order to liberate some RAM).
