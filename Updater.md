@@ -52,7 +52,7 @@ Update recipe is a script that does all the custom update. Benefits of having mo
 - starts sysupgrade with correct parameters
 
 
-#### Custom updater recipe in details
+## Custom updater recipe in details
 
 In most cases system upgrade is done in the following steps:
 
