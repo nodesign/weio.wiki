@@ -1,5 +1,3 @@
-# Updater
-
 ## Description
 Updater is a piece of software that connects to a device management and provisioning server
 and downloads new FW version (and optionally upgrade instructions) from a predefined or given URL.
