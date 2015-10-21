@@ -67,6 +67,7 @@ So, since this is a piece of binary code, Updater treats it like any other binar
 TBD - do we give back control to Updater - i.e. is custom_update_recipe used only for pre-image-fetch and pre-sysupgrade routines,
 of we just relinquish the control to custom_update_recipe which finishes a job and reboots.
 
+**Note by ks156** : I think that custom_update_recipe must handle the complete process until reboot (reboot included). It would allow to make update even if a major bug or everything else that (could) break the default procedure is detected.
 
 #### Parameter 2 - URL of the sysimage
 
