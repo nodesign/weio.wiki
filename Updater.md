@@ -27,12 +27,12 @@ Update recipe is a script that does all the custom update. Benefits of having mo
             {
                 "download_url": "http://we-io.net/downloads/v1.1/weio.tar.gz", 
                 "name": "weio.tar.gz", 
-                "size": 3762
+                "md5": 3762
             }, 
             {
                 "download_url": "http://we-io.net/downloads/v1.1/weio_recovery.bin", 
                 "name": "weio_recovery.bin", 
-                "size": 13434884
+                "md5": 13434884
             }
         ], 
         "body": ": WeIO is much more stable and a lot of new drivers has been added", 
