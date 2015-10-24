@@ -25,12 +25,12 @@ Update recipe is a script that does all the custom update. Benefits of having mo
     {
         "assets": [
             {
-                "browser_download_url": "http://we-io.net/downloads/v1.1/weio.tar.gz", 
+                "download_url": "http://we-io.net/downloads/v1.1/weio.tar.gz", 
                 "name": "weio.tar.gz", 
                 "size": 3762
             }, 
             {
-                "browser_download_url": "http://we-io.net/downloads/v1.1/weio_recovery.bin", 
+                "download_url": "http://we-io.net/downloads/v1.1/weio_recovery.bin", 
                 "name": "weio_recovery.bin", 
                 "size": 13434884
             }
