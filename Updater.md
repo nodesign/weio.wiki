@@ -88,3 +88,37 @@ So, since this is a piece of binary code, Updater treats it like any other binar
 - Goes to URL and fetches custom_update_recipe binary
 - Verifies integrity with MD5 SUM
 - Executes custom_update_recipe binary (for example by forking it in a separate shel process)
+
+## Tool for creating new update
+Here you will find a script that will prepare new update.
+https://github.com/nodesign/weio/blob/next/updateMaker/prepareForWeIOServer/prepareUpdate.py
+To execute this script you will need 2 files in it's directory :
+recipe (this is script or executable that will do actual update procedure)
+weio_recovery.bin
+
+<strong>Don't put extension to recipe. It will be executed with python function `subprocess.call("/tmp/recipe")`. That gives you freedom to make recipe in every possible exe manner (python script, shell script or binary)</strong>
+
+Execute script by providing path to directory where these 2 files are stored and version number
+```shell
+uros$ python prepareUpdate.py ./ v1.2
+```
+
+Script will measure file sizes and md5 for both files and generate json file. Here is one generated for this example :
+```json
+{
+    "recipe": {
+        "body": "This is a brand new version of WeIO great software", 
+        "download_url": "http://we-io.net/downloads/v1.2/recipe", 
+        "md5": "6889b8ee3ea5c5224af755b671b49574", 
+        "size": 4402, 
+        "title": "Update to v1.2", 
+        "version": "v1.2"
+    }, 
+    "recovery": {
+        "download_url": "http://we-io.net/downloads/v1.2/weio_recovery.bin", 
+        "md5": "22b0385fd844b22936885a4c9e34c72a", 
+        "size": 12058628
+    }
+}
+```
+Edit manuallu this json file to change title and body that will be displayed in the web interface
