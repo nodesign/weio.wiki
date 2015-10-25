@@ -121,4 +121,13 @@ Script will measure file sizes and md5 for both files and generate json file. He
     }
 }
 ```
-Edit manuallu this json file to change title and body that will be displayed in the web interface
+File named updateWeio.json will be generated.
+Edit manually this file to change title and body that will be displayed in the web interface. 
+
+## Uploading files to WeIO server
+This procedure is available only for WeIO authors. However if you forked this project and you want to make your own versions switch to your local repository by providing your own server and setting alternative repository :
+https://github.com/nodesign/weio/blob/next/config.weio#L31-L33
+
+Upload updateWeio.json to the root of downloads directory. Make new subdirectory for your version (for example v1.2).
+Inside subdirectory put `recipe` and `weio_recovery.bin`
+
