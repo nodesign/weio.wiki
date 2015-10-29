@@ -1,4 +1,4 @@
-# WeIO Recovery - Manual Update
+# WeIO Recovery - Manual Update Offline
 Sometimes we might find ourselves with unusable board. This can be for several reasons:
 - Update that did not finished correctly
 - Some installations that broke something into the system
@@ -30,3 +30,44 @@ To explain a bit this procedure for the people who would like to know how this w
 - In the special case (when `SOFT RESET` button is held on power-on) U-Boot will scan all external storage for the binary named `weio_recovery.bin`
 - If this bianry is found, it will load it in RAM from external storage, then erase current system from internal flash and then write new form RAM into the flash
 - Then u-boot will reset the board and boot in the normal way, loading Linux from flash - but this time there will be new system image (this one that was just written previously) 
+
+# WeIO Recovery - Manual Update Online
+If from any reason offline method don't work it's possible to update WeIO to the newest version using the following script directly from WeIO IDE interface. Your WeIO board needs to be connected to the Internet in order to correctly do it's update.
+
+This script will download the latest version of WeIO software and then start upgrade by completely replacing the old one. All your projects and configuration of WeIO board WILL BE preserved by this method. However we are suggesting that you do backup before doing update.
+
+- Open WeIO IDE and make sure that your board is connected to the Internet.
+- Click on the project > Create new project to create a new one
+- Inside main.py file copy paste this script
+- Be patient, update can be long (up to 5min) 
+- Enjoy brand new WeIO :)
+
+```python
+from weioLib.weio import *
+import urllib, os, subprocess
+
+def setup():
+    attach.process(myProcess)
+    
+def myProcess():
+    print("Hello world")
+    url = "http://we-io.net/downloads/update/bundle/updateRecipe"
+    response = urllib.urlopen(url)
+    data = response.read()
+    filename = "/tmp/updateRecipe"
+    f = open(filename, 'w')
+    f.write(data)
+    f.close()
+    os.chmod(filename, 0755)
+    print "Updater will now install the newest WeIO firmware"
+    print "Please don't touch a thing, this procedure can be long (up to 5min)"
+    print "Wait until LED blinking stops at one LED and stays still"
+    print "If you turn off the power you can easily brick your board\n\n"
+
+    print "Update will start in :"    
+    for a in range(20):
+        print 20-a, "s"
+        delay(1000)
+
+    p = subprocess.call(filename)
+```
