@@ -128,4 +128,4 @@ Edit manually this file to change title and body that will be displayed in the w
 This procedure is available only for WeIO authors. However if you forked this project and you want to make your own versions switch to your local repository by providing your own server and setting alternative repository :
 https://github.com/nodesign/weio/blob/next/config.weio#L31-L33
 
-Upload updateWeio.json to the root of downloads directory. Make new subdirectory to correspond to `download_url` put in JSON, and put there `recipe` and `weio_recovery.bin`
+Upload `updateWeio.json` to the well-known-address defined in [`config.weio`])https://github.com/nodesign/weio/blob/master/config.weio#L31). Place `recipe` and `weio_recovery.bin` to locations defined in `download_url` in JSON.
