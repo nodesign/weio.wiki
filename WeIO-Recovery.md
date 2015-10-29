@@ -38,7 +38,7 @@ This script will download the latest version of WeIO software and then start upg
 
 - Open WeIO IDE and make sure that your board is connected to the Internet.
 - Click on the project > Create new project to create a new one
-- Inside main.py file copy paste this script
+- Inside main.py file copy paste this script and run it
 - Be patient, update can be long (up to 5min) 
 - Enjoy brand new WeIO :)
 
