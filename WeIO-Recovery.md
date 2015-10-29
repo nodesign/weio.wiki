@@ -7,8 +7,8 @@ This script will download the latest version of WeIO software and then start upg
 - Click on the project > Create new project to create a new one
 - Inside main.py file copy paste this script and run it
 - Be patient, update can be long (up to 5min) 
-- Wait until update process is finished (bootloader will pick new FW and write it into the flash)
-You will see new Linux booting and blinking the LEDs
+- Wait until update process is finished (bootloader will pick new FW and write it into the flash).
+- You will see new Linux booting and blinking the LEDs
 - When only AP or STA led is lit - boot is finished and WeIO is up
 - Enjoy brand new WeIO :)
 
