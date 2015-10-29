@@ -121,7 +121,7 @@ Script will measure file sizes and md5 for both files and generate json file. He
     }
 }
 ```
-File named updateWeio.json will be generated.
+File named `updateWeio.json` will be generated.
 Edit manually this file to change title and body that will be displayed in the web interface. 
 
 ## Uploading files to WeIO server
