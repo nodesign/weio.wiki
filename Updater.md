@@ -5,8 +5,7 @@ and downloads new FW version (and optionally upgrade instructions) from a predef
 Then it applies `sysupgrade` with preserving the needed system state (user installed packages, modified files, etc) - as explained here: http://wiki.openwrt.org/doc/howto/generic.sysupgrade
 
 To be more flexible this whole procedure is divided in two parts:
-- Updater downloads update recipe from a distant server
-- Updater checks MD5 integrity of this recipe
+- Updater downloads update recipe from a distant server (and checks MD5 integrity of this recipe)
 - Updater starts update recipe which finishes the update procedure
 
 Update recipe is a script that does all the custom update. Benefits of having most of the update process in separate remote script is that this script can evolve and be changed and customized (as opposed to a lightweight Updater that is on the board somewhere deployed in the field).
