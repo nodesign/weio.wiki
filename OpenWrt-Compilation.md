@@ -45,4 +45,4 @@ make -j 4
 Navigate to the folder `openwrt/bin` and look for a file `openwrt-ar71xx-generic-weio-squashfs-sysupgrade.bin`. Copy it to the SD card and rename it to `weio_recovery.bin`.
 
 - Update the board  
-Plug the SD card to the board, and hold the Soft Reset button while applying power via USB. U-boot will automatically update the board with the newest firmware.
+Plug the SD card to the board, and hold the Soft Reset button while applying power via USB. U-boot will automatically update the board with the newest firmware. More details for how to manually flash your WeIO boards you can find here : https://github.com/nodesign/weio/wiki/WeIO-Recovery
