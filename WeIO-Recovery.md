@@ -90,18 +90,19 @@ start 284170288 size -195638799 name r`ó¬0òqÐðÓðpr762À±ràüô²ÒýÄ�
 First, you must be able to display the serial console. The serial console is accessible via RS232, at 115200 bauds. From my side, I use screen, which work well both for Linux and OSX. For Windows users, hyper terminal or putty will do the job.
 
 Once connected via RS232 to the board, you'll probably see the strange message above. If it's the case, follow these instructions :
+
 1. Format a USB flash drive (FAT32)
-2. Download the latest weio_recovery.bin file from here : https://github.com/nodesign/weio/releas ... covery.bin
+2. Download the latest weio_recovery.bin file from [here](https://github.com/nodesign/weio/releases)
 3. Copy weio_recovery.bin on the usb flash drive
 4. Plug the flash drive in Weio
 5. Connect to the debug console via RS232
 6. Press the RST switch located between 3V3 and SDA pin : the CPU will reset
 7. When the system boots (ie when the message U-Boot 1.1.4-gee517e1a (Nov 4 2014 - 13:53:19) is displayed), press ESC to enter u-boot
 8. You'll see the following message :
-```bash
-Hit '<ESC>' key(s) to stop autoboot:  0 
-ar7240> usb start
-````
+   ```bash
+   Hit '<ESC>' key(s) to stop autoboot:  0 
+   ar7240>
+   ```
 9. Type the following commands (BE CAREFUL when you type the commands. If address are wrong, you may erase all the flash content, included u-boot. In this case, the board will be definitively bricked ! Please read carefully the following, and don't do anything if you're not sure of your command. Ask me if you have questions  ;) )
 
 ```bash
