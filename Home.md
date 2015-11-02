@@ -1,4 +1,4 @@
-# WeIO tst
+# WeIO
 
 WeIO is an innovative open source hardware and software platform for rapid prototyping and creation of wirelessly connected interactive objects using popular web languages such as HTML5 or Python.
 
