@@ -7,10 +7,9 @@ sudo apt-get install git-core build-essential libssl-dev libncurses5-dev unzip g
 ```
 
 
-- Clone the OpenWrt repo and switch to branch 'weio'
+- Clone the OpenWrt repo
 ```bash
 git clone git://git.openwrt.org/15.05/openwrt.git
-cd openwrt
 ```
 
 - Clone the WeIO repo and switch to branch 'next'
