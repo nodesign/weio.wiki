@@ -3,7 +3,7 @@
 - Install tools that are needed for correct compilation. For example on Ubuntu Linux you will install these packages
 ```bash
 sudo apt-get update
-sudo apt-get install git-core build-essential libssl-dev libncurses5-dev unzip gawk libxml-parser-perl
+sudo apt-get install git-core subversion build-essential libssl-dev libncurses5-dev unzip gawk libxml-parser-perl
 ```
 
 
