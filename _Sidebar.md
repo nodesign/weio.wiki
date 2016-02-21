@@ -3,6 +3,7 @@
 - [Supported Hardware](https://github.com/nodesign/weio/wiki/Supported-hardware)
 - [How-to extend WeIO flash space](https://github.com/nodesign/weio/wiki/How-to-extend-WeIO-flash-space)
 - [WeIO Super Starter Kit Components](https://github.com/nodesign/weio/wiki/WeIO-Super-Starter-Kit-Components)
+- [OTA Updates](https://github.com/nodesign/weio/wiki/Updater)
 - Troubleshooting
   - [Login Cookie Expiration](https://github.com/nodesign/weio/wiki/Login-Cookie-Expiration-Problem)
 - Misc
