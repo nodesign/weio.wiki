@@ -140,10 +140,10 @@ reading weio_recovery.bin
 13434884 bytes read in 77800703 ms ( 0 kB/s)
 ```
 
-Read weio_recovery.bin from the USB flash drive. The system indicates that it reads 1343884 bytes. This value is important, and must be converted in hexadecimal (http://www.binaryhexconverter.com/decim ... -converter). In my case, it's cd0004 in hexadecimal (0xcd0004)
+Read weio_recovery.bin from the USB flash drive. The ${filesize} variable is automatically expanded by uboot to match the file read with "fatload"
 
 ```bash
-ar7240> cp.b 0x80050000 0x9f050000 0xcd0004
+ar7240> cp.b 0x80050000 0x9f050000 ${filesize}
 Copy to Flash... .............................................................................................................................................................................................................done
 ```
 This command copy the file in the flash memory. All is now done. Just type the command boot.
