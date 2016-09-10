@@ -19,30 +19,26 @@ Update recipe is a script that does all the custom update. Benefits of having mo
 3. Updater checks `config.weio` for 2 things:
  - Current version number
  - URL of the update JSON metadata, which is similar to this:
- ```json
- [
-    {
-        "assets": [
-            {
-                "download_url": "http://we-io.net/downloads/v1.1/weio.tar.gz", 
-                "name": "weio.tar.gz", 
-                "md5": 3762
-            }, 
-            {
-                "download_url": "http://we-io.net/downloads/v1.1/weio_recovery.bin", 
-                "name": "weio_recovery.bin", 
-                "md5": 13434884
-            }
-        ], 
-        "body": ": WeIO is much more stable and a lot of new drivers has been added", 
-        "name": "Attention. After downloading new version and starting install procedure please wait until 2 green LEDs stop to blink", 
-        "tag_name": "v1.1" 
+```json
+{
+    "recipe": {
+        "body": "This is a brand new version of WeIO great software", 
+        "download_url": "http://we-io.net/downloads/v1.2/recipe", 
+        "md5": "6889b8ee3ea5c5224af755b671b49574", 
+        "size": 4402, 
+        "title": "Update to v1.2", 
+        "version": "v1.2"
+    }, 
+    "recovery": {
+        "download_url": "http://we-io.net/downloads/v1.2/weio_recovery.bin", 
+        "md5": "22b0385fd844b22936885a4c9e34c72a", 
+        "size": 12058628
     }
- ]
- ```
-4. Updater downloads update.json metadata:
+}
+```
+4. Updater downloads `update.json` metadata:
  - it reads from it LATEST release number and
- - if this number is bigger than current release, Updater looks in the update.json metadata to see URL of the update recipe to use and downloads it
+ - if this number is bigger than current release, Updater looks in the `update.json` metadata to see URL of the update recipe to use and downloads it
 
 6. Updater starts recipe as a separate process (subprocess) and this recipe script finishes the update procedure:
 - downloads sysupgrade image from internally hard-coded location (in the recipe)
