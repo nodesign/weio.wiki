@@ -165,13 +165,13 @@ tmpfs                   512.0K         0    512.0K   0% /dev
 In my case, I have now 3.5GB of free space !
 
 ## Adding virtual RAM
-WeIO has 64Mb of RAM however sometimes this is not enough. In these cases it's possible to allocate some additional space on the hard drive and use it as RAM. For that purpose that space must be specially formated, as partition or as file. Here will be explained how to use one file as swap space.
+WeIO has 64Mb of physical RAM and sometimes this is not enough. In these cases it's possible to allocate additional space on the hard drive and use it as RAM. For that purpose that space must be specially formated, as partition or as file. Here will be explained how to use one file as swap space.
 
 ```
 root@WEIO:/# opkg install swap-utils
 root@WEIO:/# dd if=/dev/zero of=/swapfile bs=1024 count=1023996   # Create a 1GB swap file at /swapfile (1024*1000Mb = 1023996) 
 ```
-Be patient this procedure will take long. Bigger the file longer time to wait. Tell Linux to use this file as partition
+Be patient this procedure will take long. Bigger the file longer time to wait. When finished tell Linux to use this file as partition
 ```
 root@WEIO:/# mkswap /swapfile
 ```
@@ -193,7 +193,7 @@ root@WEIO:/# /etc/init.d/fstab restart
 If you want to check if your system is using properly swap ram, run some application that needs a lot of ram and then check swap usage 
 ```
 root@WEIO:~# swapon -s
-Filename				Type		Size	Used	Priority
-/swapfile                               file		1023996	3744	-1
+Filename     Type    Size       Used    Priority
+/swapfile    file    1023996    3744    -1
 ```
 
