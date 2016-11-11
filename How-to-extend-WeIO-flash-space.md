@@ -165,7 +165,7 @@ tmpfs                   512.0K         0    512.0K   0% /dev
 In my case, I have now 3.5GB of free space !
 
 ## Adding virtual RAM
-WeIO has 64Mb of physical RAM and sometimes this is not enough. In these cases it's possible to allocate additional space on the hard drive and use it as RAM. For that purpose that space must be specially formated, as partition or as file. Here will be explained how to use one file as swap space.
+WeIO has 64Mb of physical RAM and sometimes this is not enough. In these cases it's possible to allocate additional space on the hard drive and use it as RAM. For that purpose that space must be specially formated, as partition or as file. Here will be explained how to use one file as swap space. Virtual memory in jargon is called swap space. You can read more about here : https://www.centos.org/docs/5/html/5.2/Deployment_Guide/s1-swap-what-is.html
 
 ```
 root@WEIO:/# opkg install swap-utils
@@ -196,4 +196,3 @@ root@WEIO:~# swapon -s
 Filename     Type    Size       Used    Priority
 /swapfile    file    1023996    3744    -1
 ```
-
