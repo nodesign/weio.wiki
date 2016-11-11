@@ -183,7 +183,7 @@ Add this section at the end of file
 ```
 # a swap file
 config 'swap'
-        option  device  '/mnt/shared/swap'
+        option  device  '/swapfile'
         option  enable  '1'
 ```
 Restart fstab
